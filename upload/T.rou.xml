@@ -1,0 +1,2827 @@
+<routes>
+  <vType id="walk" vClass="pedestrian" maxSpeed="1.3" speedFactor="1" speedDev="0" />
+  <vType id="car" vClass="passenger" length="5" minGap="2.5" />
+  <vehicle id="AB_0_2" type="car" departLane="best" departSpeed="max" depart="10.2">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AB_0_14" type="car" departLane="best" departSpeed="max" depart="12.2">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AB_0_13" type="car" departLane="best" departSpeed="max" depart="13.0">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BC_0_6" type="car" departLane="3" departSpeed="max" depart="20.6">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="BA_0_0" type="car" departLane="3" departSpeed="max" depart="22.0">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BB_0_0" type="car" departLane="4" departSpeed="max" depart="24.0">
+    <route edges="Bpre Bpost" />
+  </vehicle>
+  <person id="down_0" type="walk" departPos="0" depart="25.6">
+    <walk edges="north island south" speed="1.3" />
+  </person>
+  <vehicle id="BC_0_4" type="car" departLane="3" departSpeed="max" depart="30.8">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="AB_0_10" type="car" departLane="best" departSpeed="max" depart="35.6">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <person id="up_0" type="walk" departPos="-0.1" depart="37.4">
+    <walk edges="south island north" speed="1.3" />
+  </person>
+  <vehicle id="AB_0_15" type="car" departLane="best" departSpeed="max" depart="38.2">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BC_0_7" type="car" departLane="3" departSpeed="max" depart="38.2">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="BA_0_2" type="car" departLane="3" departSpeed="max" depart="40.2">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="AB_0_7" type="car" departLane="best" departSpeed="max" depart="41.8">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AB_0_1" type="car" departLane="best" departSpeed="max" depart="45.6">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AB_0_6" type="car" departLane="best" departSpeed="max" depart="57.0">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BC_0_1" type="car" departLane="3" departSpeed="max" depart="57.4">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="CB_0_3" type="car" departLane="best" departSpeed="max" depart="59.2">
+    <route edges="Cin Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BB_0_5" type="car" departLane="4" departSpeed="max" depart="63.4">
+    <route edges="Bpre Bpost" />
+  </vehicle>
+  <vehicle id="BC_0_8" type="car" departLane="3" departSpeed="max" depart="68.0">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <person id="up_1" type="walk" departPos="-0.1" depart="69.2">
+    <walk edges="south island north" speed="1.3" />
+  </person>
+  <vehicle id="BC_0_2" type="car" departLane="3" departSpeed="max" depart="75.0">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="BC_0_0" type="car" departLane="3" departSpeed="max" depart="77.8">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="CC_0_1" type="car" departLane="best" departSpeed="max" depart="78.0">
+    <route edges="Cin Cout" />
+  </vehicle>
+  <vehicle id="BC_0_10" type="car" departLane="3" departSpeed="max" depart="87.4">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="AB_0_16" type="car" departLane="best" departSpeed="max" depart="89.4">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AB_0_5" type="car" departLane="best" departSpeed="max" depart="91.4">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AB_0_17" type="car" departLane="best" departSpeed="max" depart="95.2">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="CB_0_0" type="car" departLane="best" departSpeed="max" depart="99.8">
+    <route edges="Cin Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AB_0_4" type="car" departLane="best" departSpeed="max" depart="100.2">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BA_0_5" type="car" departLane="1" departSpeed="max" depart="101.8">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <person id="down_1" type="walk" departPos="0" depart="106.6">
+    <walk edges="north island south" speed="1.3" />
+  </person>
+  <vehicle id="CA_0_4" type="car" departLane="best" departSpeed="max" depart="111.8">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="AB_0_3" type="car" departLane="best" departSpeed="max" depart="112.6">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="CA_0_1" type="car" departLane="best" departSpeed="max" depart="119.4">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="BA_0_4" type="car" departLane="3" departSpeed="max" depart="138.8">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <person id="down_2" type="walk" departPos="0" depart="150.8">
+    <walk edges="north island south" speed="1.3" />
+  </person>
+  <vehicle id="BB_0_1" type="car" departLane="4" departSpeed="max" depart="155.2">
+    <route edges="Bpre Bpost" />
+  </vehicle>
+  <vehicle id="CC_0_0" type="car" departLane="best" departSpeed="max" depart="157.0">
+    <route edges="Cin Cout" />
+  </vehicle>
+  <vehicle id="BB_0_2" type="car" departLane="4" departSpeed="max" depart="159.8">
+    <route edges="Bpre Bpost" />
+  </vehicle>
+  <person id="up_2" type="walk" departPos="-0.1" depart="160.4">
+    <walk edges="south island north" speed="1.3" />
+  </person>
+  <vehicle id="BA_0_3" type="car" departLane="1" departSpeed="max" depart="164.8">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="CA_0_5" type="car" departLane="best" departSpeed="max" depart="170.0">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="AB_0_12" type="car" departLane="best" departSpeed="max" depart="172.8">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BB_0_4" type="car" departLane="4" departSpeed="max" depart="173.2">
+    <route edges="Bpre Bpost" />
+  </vehicle>
+  <person id="up_3" type="walk" departPos="-0.1" depart="181.4">
+    <walk edges="south island north" speed="1.3" />
+  </person>
+  <vehicle id="BB_0_3" type="car" departLane="4" departSpeed="max" depart="186.2">
+    <route edges="Bpre Bpost" />
+  </vehicle>
+  <vehicle id="CB_0_1" type="car" departLane="best" departSpeed="max" depart="187.0">
+    <route edges="Cin Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BC_0_3" type="car" departLane="3" departSpeed="max" depart="189.4">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="CA_0_7" type="car" departLane="best" departSpeed="max" depart="193.4">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="CA_0_6" type="car" departLane="best" departSpeed="max" depart="197.6">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="BC_0_9" type="car" departLane="3" departSpeed="max" depart="198.8">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <person id="down_3" type="walk" departPos="0" depart="200.2">
+    <walk edges="north island south" speed="1.3" />
+  </person>
+  <vehicle id="AC_0_0" type="car" departLane="best" departSpeed="max" depart="206.8">
+    <route edges="Ain Cout" />
+  </vehicle>
+  <vehicle id="CC_0_3" type="car" departLane="best" departSpeed="max" depart="208.0">
+    <route edges="Cin Cout" />
+  </vehicle>
+  <vehicle id="CA_0_2" type="car" departLane="best" departSpeed="max" depart="208.4">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="AB_0_9" type="car" departLane="best" departSpeed="max" depart="223.2">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BC_0_5" type="car" departLane="3" departSpeed="max" depart="225.4">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="CB_0_2" type="car" departLane="best" departSpeed="max" depart="225.6">
+    <route edges="Cin Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AB_0_11" type="car" departLane="best" departSpeed="max" depart="241.8">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="CC_0_2" type="car" departLane="best" departSpeed="max" depart="245.4">
+    <route edges="Cin Cout" />
+  </vehicle>
+  <vehicle id="AC_0_1" type="car" departLane="best" departSpeed="max" depart="246.4">
+    <route edges="Ain Cout" />
+  </vehicle>
+  <vehicle id="AB_0_0" type="car" departLane="best" departSpeed="max" depart="261.8">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <person id="up_4" type="walk" departPos="-0.1" depart="267.0">
+    <walk edges="south island north" speed="1.3" />
+  </person>
+  <vehicle id="BA_0_1" type="car" departLane="3" departSpeed="max" depart="267.6">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="AB_0_8" type="car" departLane="best" departSpeed="max" depart="277.0">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <person id="down_4" type="walk" departPos="0" depart="279.2">
+    <walk edges="north island south" speed="1.3" />
+  </person>
+  <vehicle id="CA_0_3" type="car" departLane="best" departSpeed="max" depart="288.8">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="CA_0_0" type="car" departLane="best" departSpeed="max" depart="293.4">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="CA_1_7" type="car" departLane="best" departSpeed="max" depart="301.0">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="AB_1_12" type="car" departLane="best" departSpeed="max" depart="302.6">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AB_1_0" type="car" departLane="best" departSpeed="max" depart="310.8">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BA_1_4" type="car" departLane="1" departSpeed="max" depart="320.4">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BA_1_7" type="car" departLane="1" departSpeed="max" depart="323.2">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BA_1_1" type="car" departLane="1" departSpeed="max" depart="323.8">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BA_1_10" type="car" departLane="3" departSpeed="max" depart="327.8">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BA_1_9" type="car" departLane="1" departSpeed="max" depart="328.0">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BB_1_1" type="car" departLane="4" departSpeed="max" depart="328.0">
+    <route edges="Bpre Bpost" />
+  </vehicle>
+  <vehicle id="CA_1_1" type="car" departLane="best" departSpeed="max" depart="328.4">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="BC_1_11" type="car" departLane="3" departSpeed="max" depart="329.6">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="BC_1_13" type="car" departLane="3" departSpeed="max" depart="330.0">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="BA_1_8" type="car" departLane="3" departSpeed="max" depart="332.8">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <person id="down_5" type="walk" departPos="0" depart="349.4">
+    <walk edges="north island south" speed="1.3" />
+  </person>
+  <vehicle id="BB_1_0" type="car" departLane="4" departSpeed="max" depart="354.2">
+    <route edges="Bpre Bpost" />
+  </vehicle>
+  <person id="up_5" type="walk" departPos="-0.1" depart="354.8">
+    <walk edges="south island north" speed="1.3" />
+  </person>
+  <vehicle id="CA_1_0" type="car" departLane="best" departSpeed="max" depart="355.8">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="BB_1_3" type="car" departLane="4" departSpeed="max" depart="364.6">
+    <route edges="Bpre Bpost" />
+  </vehicle>
+  <vehicle id="AB_1_13" type="car" departLane="best" departSpeed="max" depart="365.2">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <person id="down_6" type="walk" departPos="0" depart="370.8">
+    <walk edges="north island south" speed="1.3" />
+  </person>
+  <person id="up_6" type="walk" departPos="-0.1" depart="372.6">
+    <walk edges="south island north" speed="1.3" />
+  </person>
+  <vehicle id="AB_1_2" type="car" departLane="best" departSpeed="max" depart="381.4">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AB_1_8" type="car" departLane="best" departSpeed="max" depart="390.2">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BC_1_7" type="car" departLane="3" departSpeed="max" depart="397.6">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="BC_1_5" type="car" departLane="3" departSpeed="max" depart="406.8">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="CA_1_6" type="car" departLane="best" departSpeed="max" depart="409.4">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="CA_1_2" type="car" departLane="best" departSpeed="max" depart="413.0">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="AB_1_11" type="car" departLane="best" departSpeed="max" depart="413.8">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="CC_1_0" type="car" departLane="best" departSpeed="max" depart="415.8">
+    <route edges="Cin Cout" />
+  </vehicle>
+  <vehicle id="BA_1_0" type="car" departLane="1" departSpeed="max" depart="421.4">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BA_1_3" type="car" departLane="1" departSpeed="max" depart="428.4">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="CA_1_4" type="car" departLane="best" departSpeed="max" depart="439.2">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <person id="down_7" type="walk" departPos="0" depart="444.2">
+    <walk edges="north island south" speed="1.3" />
+  </person>
+  <vehicle id="BB_1_2" type="car" departLane="4" departSpeed="max" depart="451.2">
+    <route edges="Bpre Bpost" />
+  </vehicle>
+  <vehicle id="BC_1_8" type="car" departLane="3" departSpeed="max" depart="462.0">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="BC_1_0" type="car" departLane="3" departSpeed="max" depart="465.2">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <person id="up_7" type="walk" departPos="-0.1" depart="466.4">
+    <walk edges="south island north" speed="1.3" />
+  </person>
+  <vehicle id="CA_1_3" type="car" departLane="best" departSpeed="max" depart="469.8">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="BC_1_4" type="car" departLane="3" departSpeed="max" depart="471.6">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="AB_1_7" type="car" departLane="best" departSpeed="max" depart="471.8">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AC_1_1" type="car" departLane="best" departSpeed="max" depart="473.0">
+    <route edges="Ain Cout" />
+  </vehicle>
+  <vehicle id="AB_1_9" type="car" departLane="best" departSpeed="max" depart="483.8">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BC_1_10" type="car" departLane="3" departSpeed="max" depart="487.2">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="BC_1_12" type="car" departLane="3" departSpeed="max" depart="487.6">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="BA_1_5" type="car" departLane="3" departSpeed="max" depart="495.2">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BC_1_14" type="car" departLane="3" departSpeed="max" depart="507.2">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="CA_1_5" type="car" departLane="best" departSpeed="max" depart="507.8">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="BA_1_6" type="car" departLane="3" departSpeed="max" depart="517.4">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <person id="up_8" type="walk" departPos="-0.1" depart="517.6">
+    <walk edges="south island north" speed="1.3" />
+  </person>
+  <person id="down_8" type="walk" departPos="0" depart="519.0">
+    <walk edges="north island south" speed="1.3" />
+  </person>
+  <vehicle id="BA_1_2" type="car" departLane="3" departSpeed="max" depart="522.0">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="AB_1_6" type="car" departLane="best" departSpeed="max" depart="523.2">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AB_1_1" type="car" departLane="best" departSpeed="max" depart="529.8">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BC_1_1" type="car" departLane="3" departSpeed="max" depart="533.2">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="BC_1_2" type="car" departLane="3" departSpeed="max" depart="537.0">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="AB_1_10" type="car" departLane="best" departSpeed="max" depart="541.2">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BC_1_3" type="car" departLane="3" departSpeed="max" depart="553.6">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="AB_1_4" type="car" departLane="best" departSpeed="max" depart="566.0">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <person id="up_9" type="walk" departPos="-0.1" depart="566.8">
+    <walk edges="south island north" speed="1.3" />
+  </person>
+  <vehicle id="BC_1_6" type="car" departLane="3" departSpeed="max" depart="574.2">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="BC_1_9" type="car" departLane="3" departSpeed="max" depart="575.0">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="AC_1_0" type="car" departLane="best" departSpeed="max" depart="585.8">
+    <route edges="Ain Cout" />
+  </vehicle>
+  <vehicle id="AB_1_5" type="car" departLane="best" departSpeed="max" depart="587.2">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AB_1_3" type="car" departLane="best" departSpeed="max" depart="593.2">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="CC_1_1" type="car" departLane="best" departSpeed="max" depart="597.2">
+    <route edges="Cin Cout" />
+  </vehicle>
+  <person id="down_9" type="walk" departPos="0" depart="598.4">
+    <walk edges="north island south" speed="1.3" />
+  </person>
+  <vehicle id="BC_2_6" type="car" departLane="3" departSpeed="max" depart="601.4">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="BA_2_3" type="car" departLane="3" departSpeed="max" depart="603.2">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="AB_2_13" type="car" departLane="best" departSpeed="max" depart="617.6">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AC_2_2" type="car" departLane="best" departSpeed="max" depart="632.2">
+    <route edges="Ain Cout" />
+  </vehicle>
+  <person id="down_10" type="walk" departPos="0" depart="636.6">
+    <walk edges="north island south" speed="1.3" />
+  </person>
+  <vehicle id="AB_2_6" type="car" departLane="best" departSpeed="max" depart="637.8">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BC_2_4" type="car" departLane="3" departSpeed="max" depart="637.8">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="AB_2_8" type="car" departLane="best" departSpeed="max" depart="639.6">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AB_2_5" type="car" departLane="best" departSpeed="max" depart="641.8">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BA_2_7" type="car" departLane="2" departSpeed="max" depart="647.2">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="AC_2_0" type="car" departLane="best" departSpeed="max" depart="651.0">
+    <route edges="Ain Cout" />
+  </vehicle>
+  <vehicle id="BB_2_0" type="car" departLane="4" departSpeed="max" depart="653.4">
+    <route edges="Bpre Bpost" />
+  </vehicle>
+  <vehicle id="BA_2_6" type="car" departLane="1" departSpeed="max" depart="655.0">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <person id="up_10" type="walk" departPos="-0.1" depart="659.8">
+    <walk edges="south island north" speed="1.3" />
+  </person>
+  <vehicle id="CA_2_5" type="car" departLane="best" departSpeed="max" depart="660.8">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="AB_2_2" type="car" departLane="best" departSpeed="max" depart="663.6">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BB_2_1" type="car" departLane="4" departSpeed="max" depart="666.0">
+    <route edges="Bpre Bpost" />
+  </vehicle>
+  <vehicle id="BC_2_1" type="car" departLane="3" departSpeed="max" depart="683.2">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="AB_2_3" type="car" departLane="best" departSpeed="max" depart="688.0">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <person id="up_11" type="walk" departPos="-0.1" depart="699.0">
+    <walk edges="south island north" speed="1.3" />
+  </person>
+  <vehicle id="BC_2_3" type="car" departLane="3" departSpeed="max" depart="702.8">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="AB_2_12" type="car" departLane="best" departSpeed="max" depart="708.2">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BA_2_9" type="car" departLane="1" departSpeed="max" depart="711.4">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BC_2_5" type="car" departLane="3" departSpeed="max" depart="713.2">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="AB_2_1" type="car" departLane="best" departSpeed="max" depart="713.8">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <person id="down_11" type="walk" departPos="0" depart="718.8">
+    <walk edges="north island south" speed="1.3" />
+  </person>
+  <vehicle id="CA_2_0" type="car" departLane="best" departSpeed="max" depart="722.2">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="BA_2_1" type="car" departLane="3" departSpeed="max" depart="723.8">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="AB_2_4" type="car" departLane="best" departSpeed="max" depart="737.8">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AB_2_0" type="car" departLane="best" departSpeed="max" depart="739.2">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AB_2_10" type="car" departLane="best" departSpeed="max" depart="740.8">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="CA_2_9" type="car" departLane="best" departSpeed="max" depart="741.2">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="AB_2_9" type="car" departLane="best" departSpeed="max" depart="747.0">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <person id="down_12" type="walk" departPos="0" depart="750.2">
+    <walk edges="north island south" speed="1.3" />
+  </person>
+  <vehicle id="AC_2_1" type="car" departLane="best" departSpeed="max" depart="755.0">
+    <route edges="Ain Cout" />
+  </vehicle>
+  <vehicle id="AB_2_7" type="car" departLane="best" departSpeed="max" depart="755.6">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <person id="up_12" type="walk" departPos="-0.1" depart="758.0">
+    <walk edges="south island north" speed="1.3" />
+  </person>
+  <vehicle id="CA_2_6" type="car" departLane="best" departSpeed="max" depart="782.8">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="AB_2_15" type="car" departLane="best" departSpeed="max" depart="788.0">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <person id="up_13" type="walk" departPos="-0.1" depart="791.0">
+    <walk edges="south island north" speed="1.3" />
+  </person>
+  <vehicle id="CA_2_8" type="car" departLane="best" departSpeed="max" depart="798.2">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="CA_2_4" type="car" departLane="best" departSpeed="max" depart="800.4">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="BC_2_2" type="car" departLane="3" departSpeed="max" depart="807.0">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <person id="down_13" type="walk" departPos="0" depart="810.2">
+    <walk edges="north island south" speed="1.3" />
+  </person>
+  <vehicle id="AB_2_16" type="car" departLane="best" departSpeed="max" depart="819.6">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="CA_2_7" type="car" departLane="best" departSpeed="max" depart="820.6">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="BA_2_0" type="car" departLane="2" departSpeed="max" depart="822.4">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BB_2_2" type="car" departLane="4" departSpeed="max" depart="825.8">
+    <route edges="Bpre Bpost" />
+  </vehicle>
+  <vehicle id="BA_2_8" type="car" departLane="1" departSpeed="max" depart="826.6">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BA_2_4" type="car" departLane="3" departSpeed="max" depart="827.0">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BB_2_3" type="car" departLane="4" departSpeed="max" depart="829.6">
+    <route edges="Bpre Bpost" />
+  </vehicle>
+  <vehicle id="CA_2_2" type="car" departLane="best" departSpeed="max" depart="837.4">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="CA_2_1" type="car" departLane="best" departSpeed="max" depart="840.4">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <person id="down_14" type="walk" departPos="0" depart="842.2">
+    <walk edges="north island south" speed="1.3" />
+  </person>
+  <vehicle id="AB_2_11" type="car" departLane="best" departSpeed="max" depart="847.2">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BA_2_10" type="car" departLane="2" departSpeed="max" depart="847.6">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <person id="up_14" type="walk" departPos="-0.1" depart="863.8">
+    <walk edges="south island north" speed="1.3" />
+  </person>
+  <vehicle id="BA_2_2" type="car" departLane="3" departSpeed="max" depart="867.8">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="CA_2_3" type="car" departLane="best" departSpeed="max" depart="870.2">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="BA_2_5" type="car" departLane="2" departSpeed="max" depart="871.6">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BC_2_0" type="car" departLane="3" departSpeed="max" depart="893.8">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="AB_2_14" type="car" departLane="best" departSpeed="max" depart="898.8">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BC_3_3" type="car" departLane="3" departSpeed="max" depart="910.0">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="BA_3_6" type="car" departLane="1" departSpeed="max" depart="917.0">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="CB_3_2" type="car" departLane="best" departSpeed="max" depart="917.8">
+    <route edges="Cin Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AB_3_9" type="car" departLane="best" departSpeed="max" depart="918.6">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AB_3_8" type="car" departLane="best" departSpeed="max" depart="928.4">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AB_3_13" type="car" departLane="best" departSpeed="max" depart="932.6">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <person id="down_15" type="walk" departPos="0" depart="940.4">
+    <walk edges="north island south" speed="1.3" />
+  </person>
+  <vehicle id="AB_3_15" type="car" departLane="best" departSpeed="max" depart="941.2">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BA_3_0" type="car" departLane="1" departSpeed="max" depart="945.8">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <person id="up_15" type="walk" departPos="-0.1" depart="948.2">
+    <walk edges="south island north" speed="1.3" />
+  </person>
+  <person id="up_16" type="walk" departPos="-0.1" depart="962.4">
+    <walk edges="south island north" speed="1.3" />
+  </person>
+  <vehicle id="AA_3_0" type="car" departLane="best" departSpeed="max" depart="966.6">
+    <route edges="Ain Aout" />
+  </vehicle>
+  <vehicle id="BC_3_2" type="car" departLane="3" departSpeed="max" depart="972.4">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="CA_3_6" type="car" departLane="best" departSpeed="max" depart="977.2">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="AB_3_6" type="car" departLane="best" departSpeed="max" depart="978.6">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BC_3_10" type="car" departLane="3" departSpeed="max" depart="981.6">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <person id="down_16" type="walk" departPos="0" depart="988.0">
+    <walk edges="north island south" speed="1.3" />
+  </person>
+  <vehicle id="AB_3_11" type="car" departLane="best" departSpeed="max" depart="993.2">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AB_3_14" type="car" departLane="best" departSpeed="max" depart="995.2">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="CB_3_0" type="car" departLane="best" departSpeed="max" depart="995.6">
+    <route edges="Cin Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BC_3_1" type="car" departLane="3" departSpeed="max" depart="996.8">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="CA_3_8" type="car" departLane="best" departSpeed="max" depart="997.8">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="BC_3_6" type="car" departLane="3" departSpeed="max" depart="1009.2">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="AB_3_17" type="car" departLane="best" departSpeed="max" depart="1013.8">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AB_3_12" type="car" departLane="best" departSpeed="max" depart="1018.4">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AB_3_1" type="car" departLane="best" departSpeed="max" depart="1020.0">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <person id="down_17" type="walk" departPos="0" depart="1020.8">
+    <walk edges="north island south" speed="1.3" />
+  </person>
+  <vehicle id="CC_3_0" type="car" departLane="best" departSpeed="max" depart="1030.2">
+    <route edges="Cin Cout" />
+  </vehicle>
+  <vehicle id="CA_3_5" type="car" departLane="best" departSpeed="max" depart="1031.8">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="BC_3_4" type="car" departLane="3" departSpeed="max" depart="1036.0">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="CA_3_0" type="car" departLane="best" departSpeed="max" depart="1036.0">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="BB_3_0" type="car" departLane="4" departSpeed="max" depart="1043.2">
+    <route edges="Bpre Bpost" />
+  </vehicle>
+  <vehicle id="BA_3_11" type="car" departLane="1" departSpeed="max" depart="1044.8">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BA_3_8" type="car" departLane="1" departSpeed="max" depart="1046.4">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="AB_3_4" type="car" departLane="best" departSpeed="max" depart="1048.0">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BA_3_7" type="car" departLane="2" departSpeed="max" depart="1049.2">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="AC_3_1" type="car" departLane="best" departSpeed="max" depart="1049.4">
+    <route edges="Ain Cout" />
+  </vehicle>
+  <vehicle id="BA_3_3" type="car" departLane="1" departSpeed="max" depart="1051.2">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="AA_3_1" type="car" departLane="best" departSpeed="max" depart="1051.6">
+    <route edges="Ain Aout" />
+  </vehicle>
+  <vehicle id="CA_3_3" type="car" departLane="best" departSpeed="max" depart="1054.4">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="AB_3_16" type="car" departLane="best" departSpeed="max" depart="1055.6">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BC_3_8" type="car" departLane="3" departSpeed="max" depart="1056.6">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="CA_3_10" type="car" departLane="best" departSpeed="max" depart="1056.8">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="CB_3_1" type="car" departLane="best" departSpeed="max" depart="1068.2">
+    <route edges="Cin Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BA_3_5" type="car" departLane="1" departSpeed="max" depart="1076.0">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <person id="up_17" type="walk" departPos="-0.1" depart="1077.4">
+    <walk edges="south island north" speed="1.3" />
+  </person>
+  <vehicle id="AB_3_18" type="car" departLane="best" departSpeed="max" depart="1085.6">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="CA_3_4" type="car" departLane="best" departSpeed="max" depart="1086.4">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="BC_3_9" type="car" departLane="3" departSpeed="max" depart="1092.6">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <person id="up_18" type="walk" departPos="-0.1" depart="1113.4">
+    <walk edges="south island north" speed="1.3" />
+  </person>
+  <vehicle id="CA_3_2" type="car" departLane="best" departSpeed="max" depart="1122.4">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="BA_3_2" type="car" departLane="1" departSpeed="max" depart="1123.4">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="AB_3_0" type="car" departLane="best" departSpeed="max" depart="1126.0">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="CA_3_1" type="car" departLane="best" departSpeed="max" depart="1126.0">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="BA_3_4" type="car" departLane="3" departSpeed="max" depart="1126.2">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="CA_3_9" type="car" departLane="best" departSpeed="max" depart="1134.2">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="AB_3_5" type="car" departLane="best" departSpeed="max" depart="1136.4">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <person id="down_18" type="walk" departPos="0" depart="1137.8">
+    <walk edges="north island south" speed="1.3" />
+  </person>
+  <person id="down_19" type="walk" departPos="0" depart="1145.0">
+    <walk edges="north island south" speed="1.3" />
+  </person>
+  <vehicle id="AB_3_3" type="car" departLane="best" departSpeed="max" depart="1153.2">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BC_3_0" type="car" departLane="3" departSpeed="max" depart="1154.2">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="AB_3_2" type="car" departLane="best" departSpeed="max" depart="1157.4">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AC_3_0" type="car" departLane="best" departSpeed="max" depart="1160.2">
+    <route edges="Ain Cout" />
+  </vehicle>
+  <person id="up_19" type="walk" departPos="-0.1" depart="1162.6">
+    <walk edges="south island north" speed="1.3" />
+  </person>
+  <vehicle id="AB_3_10" type="car" departLane="best" departSpeed="max" depart="1170.8">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BA_3_10" type="car" departLane="1" departSpeed="max" depart="1173.0">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BC_3_5" type="car" departLane="3" departSpeed="max" depart="1174.2">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="BA_3_9" type="car" departLane="1" departSpeed="max" depart="1179.2">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BA_3_1" type="car" departLane="1" departSpeed="max" depart="1183.0">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="CA_3_7" type="car" departLane="best" departSpeed="max" depart="1185.6">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="BC_3_7" type="car" departLane="3" departSpeed="max" depart="1187.2">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="AB_3_7" type="car" departLane="best" departSpeed="max" depart="1188.4">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BC_4_10" type="car" departLane="3" departSpeed="max" depart="1200.6">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <person id="up_20" type="walk" departPos="-0.1" depart="1206.4">
+    <walk edges="south island north" speed="1.3" />
+  </person>
+  <vehicle id="BA_4_1" type="car" departLane="1" departSpeed="max" depart="1209.6">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BC_4_0" type="car" departLane="3" departSpeed="max" depart="1211.2">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="CB_4_1" type="car" departLane="best" departSpeed="max" depart="1215.0">
+    <route edges="Cin Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BC_4_3" type="car" departLane="3" departSpeed="max" depart="1215.6">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="AA_4_0" type="car" departLane="best" departSpeed="max" depart="1222.8">
+    <route edges="Ain Aout" />
+  </vehicle>
+  <vehicle id="BA_4_4" type="car" departLane="2" departSpeed="max" depart="1228.4">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BB_4_0" type="car" departLane="4" departSpeed="max" depart="1228.6">
+    <route edges="Bpre Bpost" />
+  </vehicle>
+  <vehicle id="AB_4_7" type="car" departLane="best" departSpeed="max" depart="1229.2">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <person id="down_20" type="walk" departPos="0" depart="1250.8">
+    <walk edges="north island south" speed="1.3" />
+  </person>
+  <vehicle id="CA_4_6" type="car" departLane="best" departSpeed="max" depart="1262.2">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="AB_4_14" type="car" departLane="best" departSpeed="max" depart="1266.8">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AB_4_10" type="car" departLane="best" departSpeed="max" depart="1270.0">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BA_4_2" type="car" departLane="3" departSpeed="max" depart="1279.0">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="AB_4_1" type="car" departLane="best" departSpeed="max" depart="1285.8">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <person id="down_21" type="walk" departPos="0" depart="1289.2">
+    <walk edges="north island south" speed="1.3" />
+  </person>
+  <vehicle id="AC_4_1" type="car" departLane="best" departSpeed="max" depart="1289.8">
+    <route edges="Ain Cout" />
+  </vehicle>
+  <vehicle id="BA_4_0" type="car" departLane="2" departSpeed="max" depart="1293.2">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="AA_4_1" type="car" departLane="best" departSpeed="max" depart="1293.8">
+    <route edges="Ain Aout" />
+  </vehicle>
+  <vehicle id="AB_4_13" type="car" departLane="best" departSpeed="max" depart="1300.2">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BC_4_8" type="car" departLane="3" departSpeed="max" depart="1304.2">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="BC_4_1" type="car" departLane="3" departSpeed="max" depart="1306.8">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <person id="up_21" type="walk" departPos="-0.1" depart="1307.4">
+    <walk edges="south island north" speed="1.3" />
+  </person>
+  <vehicle id="AB_4_3" type="car" departLane="best" departSpeed="max" depart="1309.2">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AB_4_17" type="car" departLane="best" departSpeed="max" depart="1310.4">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AC_4_3" type="car" departLane="best" departSpeed="max" depart="1332.8">
+    <route edges="Ain Cout" />
+  </vehicle>
+  <vehicle id="BA_4_3" type="car" departLane="2" departSpeed="max" depart="1334.4">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BC_4_5" type="car" departLane="3" departSpeed="max" depart="1341.4">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <person id="down_22" type="walk" departPos="0" depart="1343.4">
+    <walk edges="north island south" speed="1.3" />
+  </person>
+  <vehicle id="BA_4_5" type="car" departLane="2" departSpeed="max" depart="1343.8">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="AB_4_0" type="car" departLane="best" departSpeed="max" depart="1345.4">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BC_4_11" type="car" departLane="3" departSpeed="max" depart="1349.0">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <person id="up_22" type="walk" departPos="-0.1" depart="1350.8">
+    <walk edges="south island north" speed="1.3" />
+  </person>
+  <vehicle id="AB_4_16" type="car" departLane="best" departSpeed="max" depart="1355.4">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="CA_4_2" type="car" departLane="best" departSpeed="max" depart="1356.0">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="BC_4_7" type="car" departLane="3" departSpeed="max" depart="1357.6">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="CA_4_3" type="car" departLane="best" departSpeed="max" depart="1358.0">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="BC_4_6" type="car" departLane="3" departSpeed="max" depart="1378.6">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="AB_4_15" type="car" departLane="best" departSpeed="max" depart="1389.2">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="CA_4_0" type="car" departLane="best" departSpeed="max" depart="1393.6">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="CB_4_0" type="car" departLane="best" departSpeed="max" depart="1402.8">
+    <route edges="Cin Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BA_4_6" type="car" departLane="3" departSpeed="max" depart="1408.6">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <person id="down_23" type="walk" departPos="0" depart="1416.0">
+    <walk edges="north island south" speed="1.3" />
+  </person>
+  <vehicle id="AB_4_11" type="car" departLane="best" departSpeed="max" depart="1418.6">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <person id="up_23" type="walk" departPos="-0.1" depart="1421.8">
+    <walk edges="south island north" speed="1.3" />
+  </person>
+  <vehicle id="AC_4_0" type="car" departLane="best" departSpeed="max" depart="1428.0">
+    <route edges="Ain Cout" />
+  </vehicle>
+  <vehicle id="BC_4_2" type="car" departLane="3" departSpeed="max" depart="1437.8">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="BC_4_4" type="car" departLane="3" departSpeed="max" depart="1444.2">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="AB_4_8" type="car" departLane="best" departSpeed="max" depart="1449.4">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <person id="up_24" type="walk" departPos="-0.1" depart="1451.8">
+    <walk edges="south island north" speed="1.3" />
+  </person>
+  <vehicle id="AB_4_9" type="car" departLane="best" departSpeed="max" depart="1460.0">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AB_4_18" type="car" departLane="best" departSpeed="max" depart="1462.0">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <person id="down_24" type="walk" departPos="0" depart="1462.4">
+    <walk edges="north island south" speed="1.3" />
+  </person>
+  <vehicle id="AB_4_6" type="car" departLane="best" departSpeed="max" depart="1465.4">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="CA_4_5" type="car" departLane="best" departSpeed="max" depart="1467.0">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="CA_4_4" type="car" departLane="best" departSpeed="max" depart="1471.8">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="AB_4_2" type="car" departLane="best" departSpeed="max" depart="1474.4">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BA_4_7" type="car" departLane="2" departSpeed="max" depart="1478.2">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="AB_4_5" type="car" departLane="best" departSpeed="max" depart="1479.8">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AC_4_2" type="car" departLane="best" departSpeed="max" depart="1480.4">
+    <route edges="Ain Cout" />
+  </vehicle>
+  <vehicle id="AB_4_19" type="car" departLane="best" departSpeed="max" depart="1481.8">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AB_4_4" type="car" departLane="best" departSpeed="max" depart="1487.4">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="CA_4_1" type="car" departLane="best" departSpeed="max" depart="1488.8">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="BC_4_9" type="car" departLane="3" departSpeed="max" depart="1490.2">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="AB_4_12" type="car" departLane="best" departSpeed="max" depart="1498.6">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="CC_5_0" type="car" departLane="best" departSpeed="max" depart="1506.2">
+    <route edges="Cin Cout" />
+  </vehicle>
+  <vehicle id="AB_5_0" type="car" departLane="best" departSpeed="max" depart="1513.0">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <person id="up_25" type="walk" departPos="-0.1" depart="1514.2">
+    <walk edges="south island north" speed="1.3" />
+  </person>
+  <vehicle id="BC_5_16" type="car" departLane="3" departSpeed="max" depart="1518.8">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <person id="down_25" type="walk" departPos="0" depart="1519.4">
+    <walk edges="north island south" speed="1.3" />
+  </person>
+  <vehicle id="AB_5_4" type="car" departLane="best" departSpeed="max" depart="1527.0">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BC_5_12" type="car" departLane="3" departSpeed="max" depart="1538.2">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="CB_5_1" type="car" departLane="best" departSpeed="max" depart="1540.8">
+    <route edges="Cin Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="CA_5_4" type="car" departLane="best" departSpeed="max" depart="1541.0">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="BB_5_2" type="car" departLane="4" departSpeed="max" depart="1543.6">
+    <route edges="Bpre Bpost" />
+  </vehicle>
+  <vehicle id="BA_5_2" type="car" departLane="3" departSpeed="max" depart="1551.0">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="CA_5_0" type="car" departLane="best" departSpeed="max" depart="1551.6">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="BA_5_8" type="car" departLane="3" departSpeed="max" depart="1552.0">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="CC_5_2" type="car" departLane="best" departSpeed="max" depart="1559.0">
+    <route edges="Cin Cout" />
+  </vehicle>
+  <vehicle id="BC_5_15" type="car" departLane="3" departSpeed="max" depart="1560.2">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <person id="up_26" type="walk" departPos="-0.1" depart="1564.6">
+    <walk edges="south island north" speed="1.3" />
+  </person>
+  <vehicle id="BC_5_10" type="car" departLane="3" departSpeed="max" depart="1569.4">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <person id="down_26" type="walk" departPos="0" depart="1585.6">
+    <walk edges="north island south" speed="1.3" />
+  </person>
+  <vehicle id="BC_5_5" type="car" departLane="3" departSpeed="max" depart="1586.0">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="AB_5_5" type="car" departLane="best" departSpeed="max" depart="1586.4">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AB_5_9" type="car" departLane="best" departSpeed="max" depart="1587.0">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BC_5_14" type="car" departLane="3" departSpeed="max" depart="1592.0">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="BB_5_0" type="car" departLane="4" departSpeed="max" depart="1599.8">
+    <route edges="Bpre Bpost" />
+  </vehicle>
+  <vehicle id="AB_5_3" type="car" departLane="best" departSpeed="max" depart="1609.6">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BC_5_11" type="car" departLane="3" departSpeed="max" depart="1616.2">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="BA_5_7" type="car" departLane="3" departSpeed="max" depart="1621.0">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BA_5_3" type="car" departLane="3" departSpeed="max" depart="1623.0">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <person id="up_27" type="walk" departPos="-0.1" depart="1623.8">
+    <walk edges="south island north" speed="1.3" />
+  </person>
+  <vehicle id="BC_5_4" type="car" departLane="3" departSpeed="max" depart="1624.4">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="BA_5_4" type="car" departLane="3" departSpeed="max" depart="1626.6">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BA_5_1" type="car" departLane="3" departSpeed="max" depart="1628.4">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="AB_5_8" type="car" departLane="best" departSpeed="max" depart="1628.8">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AB_5_1" type="car" departLane="best" departSpeed="max" depart="1629.2">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <person id="down_27" type="walk" departPos="0" depart="1634.0">
+    <walk edges="north island south" speed="1.3" />
+  </person>
+  <vehicle id="BA_5_0" type="car" departLane="3" departSpeed="max" depart="1635.2">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="CA_5_3" type="car" departLane="best" departSpeed="max" depart="1635.8">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="AB_5_2" type="car" departLane="best" departSpeed="max" depart="1664.2">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BA_5_6" type="car" departLane="2" departSpeed="max" depart="1664.8">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BC_5_3" type="car" departLane="3" departSpeed="max" depart="1666.2">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="BA_5_5" type="car" departLane="3" departSpeed="max" depart="1667.2">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BC_5_0" type="car" departLane="3" departSpeed="max" depart="1672.2">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="CB_5_0" type="car" departLane="best" departSpeed="max" depart="1680.2">
+    <route edges="Cin Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BC_5_8" type="car" departLane="3" departSpeed="max" depart="1681.0">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="BC_5_18" type="car" departLane="3" departSpeed="max" depart="1686.4">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="CB_5_3" type="car" departLane="best" departSpeed="max" depart="1687.0">
+    <route edges="Cin Bexit Bout Bpost" />
+  </vehicle>
+  <person id="down_28" type="walk" departPos="0" depart="1689.8">
+    <walk edges="north island south" speed="1.3" />
+  </person>
+  <vehicle id="BC_5_7" type="car" departLane="3" departSpeed="max" depart="1690.4">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="BC_5_17" type="car" departLane="3" departSpeed="max" depart="1694.6">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="BC_5_21" type="car" departLane="3" departSpeed="max" depart="1702.4">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="AA_5_0" type="car" departLane="best" departSpeed="max" depart="1704.4">
+    <route edges="Ain Aout" />
+  </vehicle>
+  <vehicle id="CA_5_1" type="car" departLane="best" departSpeed="max" depart="1705.6">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="BC_5_9" type="car" departLane="3" departSpeed="max" depart="1709.2">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <person id="up_28" type="walk" departPos="-0.1" depart="1711.0">
+    <walk edges="south island north" speed="1.3" />
+  </person>
+  <vehicle id="CB_5_2" type="car" departLane="best" departSpeed="max" depart="1715.4">
+    <route edges="Cin Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AB_5_6" type="car" departLane="best" departSpeed="max" depart="1732.2">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BC_5_6" type="car" departLane="3" departSpeed="max" depart="1737.4">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="CA_5_2" type="car" departLane="best" departSpeed="max" depart="1741.6">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <person id="down_29" type="walk" departPos="0" depart="1744.0">
+    <walk edges="north island south" speed="1.3" />
+  </person>
+  <vehicle id="BC_5_2" type="car" departLane="3" departSpeed="max" depart="1752.0">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="BC_5_19" type="car" departLane="3" departSpeed="max" depart="1757.8">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="AC_5_0" type="car" departLane="best" departSpeed="max" depart="1768.4">
+    <route edges="Ain Cout" />
+  </vehicle>
+  <vehicle id="BB_5_1" type="car" departLane="4" departSpeed="max" depart="1768.6">
+    <route edges="Bpre Bpost" />
+  </vehicle>
+  <vehicle id="BC_5_13" type="car" departLane="3" departSpeed="max" depart="1775.4">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="BC_5_1" type="car" departLane="3" departSpeed="max" depart="1777.4">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <person id="up_29" type="walk" departPos="-0.1" depart="1790.4">
+    <walk edges="south island north" speed="1.3" />
+  </person>
+  <vehicle id="AB_5_7" type="car" departLane="best" departSpeed="max" depart="1794.0">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BC_5_20" type="car" departLane="3" departSpeed="max" depart="1794.2">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="CC_5_1" type="car" departLane="best" departSpeed="max" depart="1795.8">
+    <route edges="Cin Cout" />
+  </vehicle>
+  <person id="up_30" type="walk" departPos="-0.1" depart="1811.8">
+    <walk edges="south island north" speed="1.3" />
+  </person>
+  <vehicle id="BC_6_7" type="car" departLane="3" departSpeed="max" depart="1826.2">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="CA_6_3" type="car" departLane="best" departSpeed="max" depart="1830.6">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="BA_6_19" type="car" departLane="2" departSpeed="max" depart="1831.6">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <person id="down_30" type="walk" departPos="0" depart="1831.6">
+    <walk edges="north island south" speed="1.3" />
+  </person>
+  <vehicle id="CC_6_0" type="car" departLane="best" departSpeed="max" depart="1832.8">
+    <route edges="Cin Cout" />
+  </vehicle>
+  <vehicle id="BA_6_4" type="car" departLane="1" departSpeed="max" depart="1849.6">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BA_6_5" type="car" departLane="2" departSpeed="max" depart="1854.6">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BC_6_3" type="car" departLane="3" departSpeed="max" depart="1856.6">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="AB_6_5" type="car" departLane="best" departSpeed="max" depart="1857.0">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AB_6_3" type="car" departLane="best" departSpeed="max" depart="1858.4">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="CA_6_2" type="car" departLane="best" departSpeed="max" depart="1863.2">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="BA_6_12" type="car" departLane="2" departSpeed="max" depart="1865.0">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <person id="up_31" type="walk" departPos="-0.1" depart="1869.8">
+    <walk edges="south island north" speed="1.3" />
+  </person>
+  <vehicle id="BC_6_11" type="car" departLane="3" departSpeed="max" depart="1884.6">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="BA_6_0" type="car" departLane="2" departSpeed="max" depart="1889.6">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="AA_6_0" type="car" departLane="best" departSpeed="max" depart="1889.8">
+    <route edges="Ain Aout" />
+  </vehicle>
+  <vehicle id="BC_6_4" type="car" departLane="3" departSpeed="max" depart="1894.6">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="BC_6_0" type="car" departLane="3" departSpeed="max" depart="1896.0">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="AB_6_6" type="car" departLane="best" departSpeed="max" depart="1901.0">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <person id="down_31" type="walk" departPos="0" depart="1905.0">
+    <walk edges="north island south" speed="1.3" />
+  </person>
+  <vehicle id="BA_6_14" type="car" departLane="2" departSpeed="max" depart="1906.0">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="AB_6_9" type="car" departLane="best" departSpeed="max" depart="1907.6">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AB_6_4" type="car" departLane="best" departSpeed="max" depart="1908.4">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="CB_6_1" type="car" departLane="best" departSpeed="max" depart="1908.4">
+    <route edges="Cin Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BC_6_19" type="car" departLane="3" departSpeed="max" depart="1911.6">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="BA_6_18" type="car" departLane="1" departSpeed="max" depart="1912.4">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <person id="down_32" type="walk" departPos="0" depart="1923.4">
+    <walk edges="north island south" speed="1.3" />
+  </person>
+  <vehicle id="BA_6_8" type="car" departLane="3" departSpeed="max" depart="1929.8">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="CC_6_1" type="car" departLane="best" departSpeed="max" depart="1934.4">
+    <route edges="Cin Cout" />
+  </vehicle>
+  <vehicle id="BC_6_1" type="car" departLane="3" departSpeed="max" depart="1937.4">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="CB_6_2" type="car" departLane="best" departSpeed="max" depart="1938.6">
+    <route edges="Cin Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BC_6_15" type="car" departLane="3" departSpeed="max" depart="1944.0">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <person id="up_32" type="walk" departPos="-0.1" depart="1944.0">
+    <walk edges="south island north" speed="1.3" />
+  </person>
+  <vehicle id="AC_6_1" type="car" departLane="best" departSpeed="max" depart="1948.2">
+    <route edges="Ain Cout" />
+  </vehicle>
+  <vehicle id="BC_6_21" type="car" departLane="3" departSpeed="max" depart="1959.2">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="BC_6_12" type="car" departLane="3" departSpeed="max" depart="1959.4">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="BC_6_16" type="car" departLane="3" departSpeed="max" depart="1959.6">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="AB_6_0" type="car" departLane="best" departSpeed="max" depart="1962.0">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="CB_6_5" type="car" departLane="best" departSpeed="max" depart="1962.8">
+    <route edges="Cin Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AC_6_0" type="car" departLane="best" departSpeed="max" depart="1963.4">
+    <route edges="Ain Cout" />
+  </vehicle>
+  <vehicle id="BC_6_8" type="car" departLane="3" departSpeed="max" depart="1966.8">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="CA_6_0" type="car" departLane="best" departSpeed="max" depart="1967.8">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="BC_6_10" type="car" departLane="3" departSpeed="max" depart="1970.2">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="AB_6_11" type="car" departLane="best" departSpeed="max" depart="1975.4">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AB_6_2" type="car" departLane="best" departSpeed="max" depart="1987.8">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BA_6_2" type="car" departLane="3" departSpeed="max" depart="1990.2">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BB_6_2" type="car" departLane="4" departSpeed="max" depart="1991.4">
+    <route edges="Bpre Bpost" />
+  </vehicle>
+  <vehicle id="CB_6_0" type="car" departLane="best" departSpeed="max" depart="1992.2">
+    <route edges="Cin Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BA_6_13" type="car" departLane="3" departSpeed="max" depart="1994.4">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BC_6_14" type="car" departLane="3" departSpeed="max" depart="1995.2">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="BC_6_20" type="car" departLane="3" departSpeed="max" depart="1998.8">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="BC_6_18" type="car" departLane="3" departSpeed="max" depart="1999.8">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="BA_6_10" type="car" departLane="3" departSpeed="max" depart="2006.6">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BA_6_16" type="car" departLane="2" departSpeed="max" depart="2013.4">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BC_6_17" type="car" departLane="3" departSpeed="max" depart="2020.4">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="AB_6_8" type="car" departLane="best" departSpeed="max" depart="2020.6">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BC_6_2" type="car" departLane="3" departSpeed="max" depart="2021.2">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="BC_6_9" type="car" departLane="3" departSpeed="max" depart="2022.2">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="BA_6_11" type="car" departLane="2" departSpeed="max" depart="2024.4">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BA_6_3" type="car" departLane="1" departSpeed="max" depart="2028.2">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BA_6_7" type="car" departLane="3" departSpeed="max" depart="2028.8">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="AB_6_7" type="car" departLane="best" departSpeed="max" depart="2029.8">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <person id="up_33" type="walk" departPos="-0.1" depart="2035.0">
+    <walk edges="south island north" speed="1.3" />
+  </person>
+  <vehicle id="BC_6_13" type="car" departLane="3" departSpeed="max" depart="2035.8">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="AB_6_12" type="car" departLane="best" departSpeed="max" depart="2039.0">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <person id="down_33" type="walk" departPos="0" depart="2039.2">
+    <walk edges="north island south" speed="1.3" />
+  </person>
+  <vehicle id="AB_6_10" type="car" departLane="best" departSpeed="max" depart="2039.4">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BA_6_9" type="car" departLane="2" departSpeed="max" depart="2050.8">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <person id="up_34" type="walk" departPos="-0.1" depart="2053.8">
+    <walk edges="south island north" speed="1.3" />
+  </person>
+  <vehicle id="BB_6_3" type="car" departLane="4" departSpeed="max" depart="2054.8">
+    <route edges="Bpre Bpost" />
+  </vehicle>
+  <vehicle id="CB_6_3" type="car" departLane="best" departSpeed="max" depart="2055.2">
+    <route edges="Cin Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BA_6_17" type="car" departLane="2" departSpeed="max" depart="2056.6">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BA_6_15" type="car" departLane="1" departSpeed="max" depart="2061.0">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="AB_6_1" type="car" departLane="best" departSpeed="max" depart="2063.2">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="CB_6_6" type="car" departLane="best" departSpeed="max" depart="2066.0">
+    <route edges="Cin Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="CA_6_1" type="car" departLane="best" departSpeed="max" depart="2068.0">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="BA_6_6" type="car" departLane="2" departSpeed="max" depart="2073.4">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BB_6_0" type="car" departLane="4" departSpeed="max" depart="2073.8">
+    <route edges="Bpre Bpost" />
+  </vehicle>
+  <vehicle id="CC_6_2" type="car" departLane="best" departSpeed="max" depart="2076.2">
+    <route edges="Cin Cout" />
+  </vehicle>
+  <person id="down_34" type="walk" departPos="0" depart="2077.2">
+    <walk edges="north island south" speed="1.3" />
+  </person>
+  <vehicle id="CB_6_4" type="car" departLane="best" departSpeed="max" depart="2083.6">
+    <route edges="Cin Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BC_6_5" type="car" departLane="3" departSpeed="max" depart="2084.2">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="BA_6_1" type="car" departLane="1" departSpeed="max" depart="2085.0">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BC_6_6" type="car" departLane="3" departSpeed="max" depart="2089.2">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="BB_6_1" type="car" departLane="4" departSpeed="max" depart="2096.6">
+    <route edges="Bpre Bpost" />
+  </vehicle>
+  <vehicle id="AC_7_0" type="car" departLane="best" departSpeed="max" depart="2104.6">
+    <route edges="Ain Cout" />
+  </vehicle>
+  <vehicle id="BA_7_13" type="car" departLane="2" departSpeed="max" depart="2107.8">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BA_7_0" type="car" departLane="3" departSpeed="max" depart="2111.0">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BC_7_0" type="car" departLane="3" departSpeed="max" depart="2112.6">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <person id="down_35" type="walk" departPos="0" depart="2113.4">
+    <walk edges="north island south" speed="1.3" />
+  </person>
+  <vehicle id="CB_7_0" type="car" departLane="best" departSpeed="max" depart="2114.6">
+    <route edges="Cin Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AB_7_4" type="car" departLane="best" departSpeed="max" depart="2119.2">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BA_7_6" type="car" departLane="1" departSpeed="max" depart="2120.4">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="AB_7_12" type="car" departLane="best" departSpeed="max" depart="2126.0">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="CB_7_2" type="car" departLane="best" departSpeed="max" depart="2128.0">
+    <route edges="Cin Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BC_7_13" type="car" departLane="3" departSpeed="max" depart="2131.0">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="BA_7_12" type="car" departLane="2" departSpeed="max" depart="2133.4">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BA_7_3" type="car" departLane="1" departSpeed="max" depart="2134.2">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="AB_7_3" type="car" departLane="best" departSpeed="max" depart="2137.2">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <person id="up_35" type="walk" departPos="-0.1" depart="2139.6">
+    <walk edges="south island north" speed="1.3" />
+  </person>
+  <vehicle id="BB_7_0" type="car" departLane="4" departSpeed="max" depart="2141.6">
+    <route edges="Bpre Bpost" />
+  </vehicle>
+  <vehicle id="BC_7_10" type="car" departLane="3" departSpeed="max" depart="2144.2">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="AB_7_5" type="car" departLane="best" departSpeed="max" depart="2144.8">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AC_7_3" type="car" departLane="best" departSpeed="max" depart="2146.8">
+    <route edges="Ain Cout" />
+  </vehicle>
+  <vehicle id="AB_7_0" type="car" departLane="best" departSpeed="max" depart="2156.6">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AB_7_6" type="car" departLane="best" departSpeed="max" depart="2162.6">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AB_7_8" type="car" departLane="best" departSpeed="max" depart="2165.4">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BC_7_9" type="car" departLane="3" departSpeed="max" depart="2167.0">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <person id="down_36" type="walk" departPos="0" depart="2169.2">
+    <walk edges="north island south" speed="1.3" />
+  </person>
+  <vehicle id="BC_7_1" type="car" departLane="3" departSpeed="max" depart="2181.6">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="BA_7_8" type="car" departLane="2" departSpeed="max" depart="2186.6">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="CB_7_3" type="car" departLane="best" departSpeed="max" depart="2196.0">
+    <route edges="Cin Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BC_7_3" type="car" departLane="3" departSpeed="max" depart="2197.6">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="AB_7_18" type="car" departLane="best" departSpeed="max" depart="2202.8">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <person id="up_36" type="walk" departPos="-0.1" depart="2206.4">
+    <walk edges="south island north" speed="1.3" />
+  </person>
+  <vehicle id="BC_7_11" type="car" departLane="3" departSpeed="max" depart="2227.6">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="CA_7_2" type="car" departLane="best" departSpeed="max" depart="2229.6">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="BA_7_9" type="car" departLane="2" departSpeed="max" depart="2233.8">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BB_7_3" type="car" departLane="4" departSpeed="max" depart="2242.2">
+    <route edges="Bpre Bpost" />
+  </vehicle>
+  <vehicle id="BA_7_15" type="car" departLane="1" departSpeed="max" depart="2243.2">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <person id="down_37" type="walk" departPos="0" depart="2250.2">
+    <walk edges="north island south" speed="1.3" />
+  </person>
+  <vehicle id="BC_7_7" type="car" departLane="3" departSpeed="max" depart="2251.0">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="BA_7_7" type="car" departLane="2" departSpeed="max" depart="2255.2">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BA_7_10" type="car" departLane="2" departSpeed="max" depart="2255.2">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="CA_7_1" type="car" departLane="best" departSpeed="max" depart="2255.6">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="AB_7_14" type="car" departLane="best" departSpeed="max" depart="2256.2">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AB_7_13" type="car" departLane="best" departSpeed="max" depart="2257.6">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <person id="up_37" type="walk" departPos="-0.1" depart="2257.8">
+    <walk edges="south island north" speed="1.3" />
+  </person>
+  <vehicle id="BC_7_12" type="car" departLane="3" departSpeed="max" depart="2262.4">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="BA_7_11" type="car" departLane="2" departSpeed="max" depart="2272.6">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="AB_7_10" type="car" departLane="best" departSpeed="max" depart="2272.8">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BA_7_4" type="car" departLane="3" departSpeed="max" depart="2275.4">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BA_7_5" type="car" departLane="1" departSpeed="max" depart="2289.0">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BC_7_6" type="car" departLane="3" departSpeed="max" depart="2290.4">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="AB_7_16" type="car" departLane="best" departSpeed="max" depart="2291.6">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BC_7_4" type="car" departLane="3" departSpeed="max" depart="2293.8">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="CA_7_5" type="car" departLane="best" departSpeed="max" depart="2299.8">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="AB_7_2" type="car" departLane="best" departSpeed="max" depart="2302.0">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AB_7_1" type="car" departLane="best" departSpeed="max" depart="2308.6">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <person id="down_38" type="walk" departPos="0" depart="2313.4">
+    <walk edges="north island south" speed="1.3" />
+  </person>
+  <vehicle id="AB_7_17" type="car" departLane="best" departSpeed="max" depart="2316.6">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="CA_7_0" type="car" departLane="best" departSpeed="max" depart="2318.4">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="BA_7_14" type="car" departLane="3" departSpeed="max" depart="2320.8">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="CA_7_6" type="car" departLane="best" departSpeed="max" depart="2321.6">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="AB_7_19" type="car" departLane="best" departSpeed="max" depart="2326.6">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BC_7_5" type="car" departLane="3" departSpeed="max" depart="2331.0">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="BB_7_2" type="car" departLane="4" departSpeed="max" depart="2331.8">
+    <route edges="Bpre Bpost" />
+  </vehicle>
+  <person id="up_38" type="walk" departPos="-0.1" depart="2335.2">
+    <walk edges="south island north" speed="1.3" />
+  </person>
+  <vehicle id="BA_7_1" type="car" departLane="2" departSpeed="max" depart="2342.4">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="AB_7_15" type="car" departLane="best" departSpeed="max" depart="2344.0">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AB_7_11" type="car" departLane="best" departSpeed="max" depart="2344.2">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BC_7_8" type="car" departLane="3" departSpeed="max" depart="2348.0">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="CB_7_1" type="car" departLane="best" departSpeed="max" depart="2352.8">
+    <route edges="Cin Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BC_7_2" type="car" departLane="3" departSpeed="max" depart="2354.4">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="CA_7_3" type="car" departLane="best" departSpeed="max" depart="2356.6">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="AB_7_7" type="car" departLane="best" departSpeed="max" depart="2357.0">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="CC_7_0" type="car" departLane="best" departSpeed="max" depart="2358.4">
+    <route edges="Cin Cout" />
+  </vehicle>
+  <vehicle id="BA_7_16" type="car" departLane="1" departSpeed="max" depart="2366.2">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BA_7_17" type="car" departLane="1" departSpeed="max" depart="2366.8">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BA_7_2" type="car" departLane="3" departSpeed="max" depart="2371.4">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="AB_7_9" type="car" departLane="best" departSpeed="max" depart="2378.6">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AC_7_1" type="car" departLane="best" departSpeed="max" depart="2378.6">
+    <route edges="Ain Cout" />
+  </vehicle>
+  <vehicle id="BB_7_1" type="car" departLane="4" departSpeed="max" depart="2380.2">
+    <route edges="Bpre Bpost" />
+  </vehicle>
+  <person id="down_39" type="walk" departPos="0" depart="2382.4">
+    <walk edges="north island south" speed="1.3" />
+  </person>
+  <person id="up_39" type="walk" departPos="-0.1" depart="2382.8">
+    <walk edges="south island north" speed="1.3" />
+  </person>
+  <vehicle id="CA_7_4" type="car" departLane="best" departSpeed="max" depart="2394.2">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="AC_7_2" type="car" departLane="best" departSpeed="max" depart="2395.2">
+    <route edges="Ain Cout" />
+  </vehicle>
+  <vehicle id="AB_8_10" type="car" departLane="best" departSpeed="max" depart="2401.2">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="CC_8_0" type="car" departLane="best" departSpeed="max" depart="2411.8">
+    <route edges="Cin Cout" />
+  </vehicle>
+  <person id="up_40" type="walk" departPos="-0.1" depart="2415.8">
+    <walk edges="south island north" speed="1.3" />
+  </person>
+  <person id="down_40" type="walk" departPos="0" depart="2417.8">
+    <walk edges="north island south" speed="1.3" />
+  </person>
+  <vehicle id="CC_8_1" type="car" departLane="best" departSpeed="max" depart="2418.8">
+    <route edges="Cin Cout" />
+  </vehicle>
+  <vehicle id="BC_8_8" type="car" departLane="3" departSpeed="max" depart="2435.0">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="CA_8_3" type="car" departLane="best" departSpeed="max" depart="2437.0">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="BC_8_14" type="car" departLane="3" departSpeed="max" depart="2438.0">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="CA_8_5" type="car" departLane="best" departSpeed="max" depart="2440.2">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="CB_8_2" type="car" departLane="best" departSpeed="max" depart="2441.0">
+    <route edges="Cin Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BA_8_5" type="car" departLane="2" departSpeed="max" depart="2443.2">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="AB_8_17" type="car" departLane="best" departSpeed="max" depart="2443.4">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AB_8_5" type="car" departLane="best" departSpeed="max" depart="2445.6">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BB_8_2" type="car" departLane="4" departSpeed="max" depart="2449.4">
+    <route edges="Bpre Bpost" />
+  </vehicle>
+  <vehicle id="AC_8_5" type="car" departLane="best" departSpeed="max" depart="2462.6">
+    <route edges="Ain Cout" />
+  </vehicle>
+  <vehicle id="BA_8_8" type="car" departLane="3" departSpeed="max" depart="2462.6">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="AB_8_8" type="car" departLane="best" departSpeed="max" depart="2464.6">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AC_8_7" type="car" departLane="best" departSpeed="max" depart="2466.0">
+    <route edges="Ain Cout" />
+  </vehicle>
+  <vehicle id="CB_8_4" type="car" departLane="best" departSpeed="max" depart="2468.0">
+    <route edges="Cin Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BA_8_9" type="car" departLane="2" departSpeed="max" depart="2472.0">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="AB_8_15" type="car" departLane="best" departSpeed="max" depart="2473.0">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BC_8_2" type="car" departLane="3" departSpeed="max" depart="2474.4">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <person id="down_41" type="walk" departPos="0" depart="2480.4">
+    <walk edges="north island south" speed="1.3" />
+  </person>
+  <vehicle id="AC_8_4" type="car" departLane="best" departSpeed="max" depart="2481.4">
+    <route edges="Ain Cout" />
+  </vehicle>
+  <vehicle id="BC_8_3" type="car" departLane="3" departSpeed="max" depart="2486.8">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="BC_8_15" type="car" departLane="3" departSpeed="max" depart="2490.6">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="CA_8_2" type="car" departLane="best" departSpeed="max" depart="2493.0">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="BA_8_18" type="car" departLane="2" departSpeed="max" depart="2499.8">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BA_8_16" type="car" departLane="2" departSpeed="max" depart="2500.4">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <person id="up_41" type="walk" departPos="-0.1" depart="2502.4">
+    <walk edges="south island north" speed="1.3" />
+  </person>
+  <vehicle id="BB_8_1" type="car" departLane="4" departSpeed="max" depart="2502.8">
+    <route edges="Bpre Bpost" />
+  </vehicle>
+  <vehicle id="BC_8_4" type="car" departLane="3" departSpeed="max" depart="2505.8">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="AB_8_13" type="car" departLane="best" departSpeed="max" depart="2507.8">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AB_8_2" type="car" departLane="best" departSpeed="max" depart="2509.2">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BA_8_15" type="car" departLane="3" departSpeed="max" depart="2509.8">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BA_8_11" type="car" departLane="3" departSpeed="max" depart="2510.6">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BB_8_0" type="car" departLane="4" departSpeed="max" depart="2510.8">
+    <route edges="Bpre Bpost" />
+  </vehicle>
+  <vehicle id="BA_8_17" type="car" departLane="1" departSpeed="max" depart="2514.2">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BC_8_5" type="car" departLane="3" departSpeed="max" depart="2514.4">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="CA_8_1" type="car" departLane="best" departSpeed="max" depart="2517.6">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="AB_8_6" type="car" departLane="best" departSpeed="max" depart="2520.2">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AC_8_0" type="car" departLane="best" departSpeed="max" depart="2522.2">
+    <route edges="Ain Cout" />
+  </vehicle>
+  <vehicle id="CB_8_6" type="car" departLane="best" departSpeed="max" depart="2522.6">
+    <route edges="Cin Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BC_8_17" type="car" departLane="3" departSpeed="max" depart="2525.4">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="BB_8_3" type="car" departLane="4" departSpeed="max" depart="2529.2">
+    <route edges="Bpre Bpost" />
+  </vehicle>
+  <person id="up_42" type="walk" departPos="-0.1" depart="2530.0">
+    <walk edges="south island north" speed="1.3" />
+  </person>
+  <person id="down_42" type="walk" departPos="0" depart="2533.4">
+    <walk edges="north island south" speed="1.3" />
+  </person>
+  <vehicle id="BC_8_0" type="car" departLane="3" departSpeed="max" depart="2537.6">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="AB_8_4" type="car" departLane="best" departSpeed="max" depart="2539.2">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BA_8_3" type="car" departLane="3" departSpeed="max" depart="2539.6">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BC_8_20" type="car" departLane="3" departSpeed="max" depart="2544.0">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="BA_8_6" type="car" departLane="2" departSpeed="max" depart="2548.2">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BA_8_1" type="car" departLane="3" departSpeed="max" depart="2551.6">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="AC_8_6" type="car" departLane="best" departSpeed="max" depart="2553.0">
+    <route edges="Ain Cout" />
+  </vehicle>
+  <vehicle id="BA_8_4" type="car" departLane="1" departSpeed="max" depart="2572.0">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BC_8_19" type="car" departLane="3" departSpeed="max" depart="2574.2">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="BA_8_0" type="car" departLane="3" departSpeed="max" depart="2575.4">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="CA_8_4" type="car" departLane="best" departSpeed="max" depart="2577.6">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="AB_8_7" type="car" departLane="best" departSpeed="max" depart="2578.0">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="CB_8_3" type="car" departLane="best" departSpeed="max" depart="2581.6">
+    <route edges="Cin Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BC_8_13" type="car" departLane="3" departSpeed="max" depart="2583.4">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="AB_8_9" type="car" departLane="best" departSpeed="max" depart="2585.8">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BA_8_7" type="car" departLane="3" departSpeed="max" depart="2588.2">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BA_8_13" type="car" departLane="2" departSpeed="max" depart="2590.4">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BC_8_18" type="car" departLane="3" departSpeed="max" depart="2593.8">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="BC_8_10" type="car" departLane="3" departSpeed="max" depart="2600.0">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="BC_8_1" type="car" departLane="3" departSpeed="max" depart="2602.4">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="AB_8_14" type="car" departLane="best" departSpeed="max" depart="2605.0">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BA_8_2" type="car" departLane="1" departSpeed="max" depart="2607.2">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="AB_8_16" type="car" departLane="best" departSpeed="max" depart="2607.8">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AC_8_2" type="car" departLane="best" departSpeed="max" depart="2607.8">
+    <route edges="Ain Cout" />
+  </vehicle>
+  <vehicle id="BC_8_7" type="car" departLane="3" departSpeed="max" depart="2611.6">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="BA_8_10" type="car" departLane="3" departSpeed="max" depart="2613.6">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BB_8_4" type="car" departLane="4" departSpeed="max" depart="2619.4">
+    <route edges="Bpre Bpost" />
+  </vehicle>
+  <vehicle id="AB_8_1" type="car" departLane="best" departSpeed="max" depart="2619.8">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BA_8_12" type="car" departLane="3" departSpeed="max" depart="2620.4">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="AA_8_0" type="car" departLane="best" departSpeed="max" depart="2620.8">
+    <route edges="Ain Aout" />
+  </vehicle>
+  <vehicle id="BC_8_6" type="car" departLane="3" departSpeed="max" depart="2627.6">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <person id="up_43" type="walk" departPos="-0.1" depart="2630.0">
+    <walk edges="south island north" speed="1.3" />
+  </person>
+  <vehicle id="BA_8_19" type="car" departLane="2" departSpeed="max" depart="2633.4">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <person id="down_43" type="walk" departPos="0" depart="2635.2">
+    <walk edges="north island south" speed="1.3" />
+  </person>
+  <vehicle id="AC_8_3" type="car" departLane="best" departSpeed="max" depart="2649.4">
+    <route edges="Ain Cout" />
+  </vehicle>
+  <vehicle id="AB_8_18" type="car" departLane="best" departSpeed="max" depart="2656.0">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="CB_8_0" type="car" departLane="best" departSpeed="max" depart="2659.4">
+    <route edges="Cin Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AC_8_1" type="car" departLane="best" departSpeed="max" depart="2661.6">
+    <route edges="Ain Cout" />
+  </vehicle>
+  <vehicle id="AB_8_3" type="car" departLane="best" departSpeed="max" depart="2662.4">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BC_8_12" type="car" departLane="3" departSpeed="max" depart="2664.4">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="BA_8_20" type="car" departLane="3" departSpeed="max" depart="2673.6">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <person id="down_44" type="walk" departPos="0" depart="2677.4">
+    <walk edges="north island south" speed="1.3" />
+  </person>
+  <vehicle id="AB_8_0" type="car" departLane="best" departSpeed="max" depart="2679.2">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="CA_8_0" type="car" departLane="best" departSpeed="max" depart="2680.2">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <person id="up_44" type="walk" departPos="-0.1" depart="2681.6">
+    <walk edges="south island north" speed="1.3" />
+  </person>
+  <vehicle id="BC_8_11" type="car" departLane="3" departSpeed="max" depart="2682.8">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="BC_8_16" type="car" departLane="3" departSpeed="max" depart="2683.2">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="CB_8_5" type="car" departLane="best" departSpeed="max" depart="2684.2">
+    <route edges="Cin Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="CB_8_1" type="car" departLane="best" departSpeed="max" depart="2688.2">
+    <route edges="Cin Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AB_8_12" type="car" departLane="best" departSpeed="max" depart="2694.6">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BC_8_9" type="car" departLane="3" departSpeed="max" depart="2694.8">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="AB_8_11" type="car" departLane="best" departSpeed="max" depart="2695.6">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BA_8_14" type="car" departLane="2" departSpeed="max" depart="2699.4">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="AB_9_1" type="car" departLane="best" departSpeed="max" depart="2700.2">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BA_9_16" type="car" departLane="1" departSpeed="max" depart="2705.0">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BA_9_9" type="car" departLane="2" departSpeed="max" depart="2705.6">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="AB_9_5" type="car" departLane="best" departSpeed="max" depart="2707.8">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BA_9_20" type="car" departLane="1" departSpeed="max" depart="2721.0">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BA_9_12" type="car" departLane="1" departSpeed="max" depart="2722.2">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="CA_9_1" type="car" departLane="best" departSpeed="max" depart="2722.8">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="AB_9_10" type="car" departLane="best" departSpeed="max" depart="2723.6">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BA_9_22" type="car" departLane="1" departSpeed="max" depart="2726.6">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="AB_9_17" type="car" departLane="best" departSpeed="max" depart="2728.2">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <person id="up_45" type="walk" departPos="-0.1" depart="2728.6">
+    <walk edges="south island north" speed="1.3" />
+  </person>
+  <vehicle id="AB_9_13" type="car" departLane="best" departSpeed="max" depart="2732.2">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BC_9_4" type="car" departLane="3" departSpeed="max" depart="2734.8">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="AB_9_14" type="car" departLane="best" departSpeed="max" depart="2735.0">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AB_9_6" type="car" departLane="best" departSpeed="max" depart="2745.8">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BC_9_5" type="car" departLane="3" departSpeed="max" depart="2748.4">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="AB_9_19" type="car" departLane="best" departSpeed="max" depart="2751.4">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BA_9_14" type="car" departLane="3" departSpeed="max" depart="2751.6">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="AB_9_20" type="car" departLane="best" departSpeed="max" depart="2752.4">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <person id="down_45" type="walk" departPos="0" depart="2754.2">
+    <walk edges="north island south" speed="1.3" />
+  </person>
+  <vehicle id="CA_9_6" type="car" departLane="best" departSpeed="max" depart="2759.6">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="BC_9_2" type="car" departLane="3" departSpeed="max" depart="2762.0">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <person id="up_46" type="walk" departPos="-0.1" depart="2763.2">
+    <walk edges="south island north" speed="1.3" />
+  </person>
+  <vehicle id="BC_9_16" type="car" departLane="3" departSpeed="max" depart="2764.0">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="BC_9_14" type="car" departLane="3" departSpeed="max" depart="2764.2">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="AB_9_24" type="car" departLane="best" departSpeed="max" depart="2767.6">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="CC_9_0" type="car" departLane="best" departSpeed="max" depart="2769.6">
+    <route edges="Cin Cout" />
+  </vehicle>
+  <vehicle id="BC_9_15" type="car" departLane="3" departSpeed="max" depart="2771.0">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="BA_9_8" type="car" departLane="2" departSpeed="max" depart="2773.4">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="CB_9_4" type="car" departLane="best" departSpeed="max" depart="2773.6">
+    <route edges="Cin Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BA_9_0" type="car" departLane="3" departSpeed="max" depart="2775.8">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BA_9_6" type="car" departLane="1" departSpeed="max" depart="2779.4">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BC_9_12" type="car" departLane="3" departSpeed="max" depart="2785.0">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="AA_9_0" type="car" departLane="best" departSpeed="max" depart="2786.6">
+    <route edges="Ain Aout" />
+  </vehicle>
+  <vehicle id="BA_9_1" type="car" departLane="1" departSpeed="max" depart="2788.6">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BA_9_7" type="car" departLane="2" departSpeed="max" depart="2793.0">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BB_9_3" type="car" departLane="4" departSpeed="max" depart="2794.8">
+    <route edges="Bpre Bpost" />
+  </vehicle>
+  <vehicle id="AB_9_9" type="car" departLane="best" departSpeed="max" depart="2798.0">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AB_9_11" type="car" departLane="best" departSpeed="max" depart="2798.6">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="CA_9_7" type="car" departLane="best" departSpeed="max" depart="2800.0">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="BC_9_13" type="car" departLane="3" departSpeed="max" depart="2808.2">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="AB_9_25" type="car" departLane="best" departSpeed="max" depart="2808.4">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <person id="down_46" type="walk" departPos="0" depart="2811.2">
+    <walk edges="north island south" speed="1.3" />
+  </person>
+  <vehicle id="BA_9_11" type="car" departLane="1" departSpeed="max" depart="2812.2">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BA_9_5" type="car" departLane="3" departSpeed="max" depart="2815.8">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BA_9_17" type="car" departLane="3" departSpeed="max" depart="2816.4">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BB_9_2" type="car" departLane="4" departSpeed="max" depart="2819.2">
+    <route edges="Bpre Bpost" />
+  </vehicle>
+  <vehicle id="BA_9_13" type="car" departLane="3" departSpeed="max" depart="2819.6">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="CA_9_2" type="car" departLane="best" departSpeed="max" depart="2820.0">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="BC_9_9" type="car" departLane="3" departSpeed="max" depart="2821.6">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="BC_9_10" type="car" departLane="3" departSpeed="max" depart="2825.0">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="AB_9_8" type="car" departLane="best" departSpeed="max" depart="2825.8">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AB_9_3" type="car" departLane="best" departSpeed="max" depart="2832.6">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="CA_9_0" type="car" departLane="best" departSpeed="max" depart="2832.8">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="BA_9_19" type="car" departLane="2" departSpeed="max" depart="2839.4">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="CA_9_3" type="car" departLane="best" departSpeed="max" depart="2846.8">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <person id="down_47" type="walk" departPos="0" depart="2847.8">
+    <walk edges="north island south" speed="1.3" />
+  </person>
+  <vehicle id="AB_9_7" type="car" departLane="best" departSpeed="max" depart="2848.6">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="CA_9_4" type="car" departLane="best" departSpeed="max" depart="2853.4">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <person id="up_47" type="walk" departPos="-0.1" depart="2857.8">
+    <walk edges="south island north" speed="1.3" />
+  </person>
+  <vehicle id="BB_9_0" type="car" departLane="4" departSpeed="max" depart="2867.2">
+    <route edges="Bpre Bpost" />
+  </vehicle>
+  <vehicle id="CB_9_1" type="car" departLane="best" departSpeed="max" depart="2868.6">
+    <route edges="Cin Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AC_9_2" type="car" departLane="best" departSpeed="max" depart="2873.2">
+    <route edges="Ain Cout" />
+  </vehicle>
+  <vehicle id="CA_9_5" type="car" departLane="best" departSpeed="max" depart="2876.4">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="BC_9_8" type="car" departLane="3" departSpeed="max" depart="2884.4">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="AB_9_22" type="car" departLane="best" departSpeed="max" depart="2894.6">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BA_9_21" type="car" departLane="2" departSpeed="max" depart="2895.6">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BA_9_18" type="car" departLane="2" departSpeed="max" depart="2896.0">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <person id="down_48" type="walk" departPos="0" depart="2896.8">
+    <walk edges="north island south" speed="1.3" />
+  </person>
+  <vehicle id="BA_9_2" type="car" departLane="3" departSpeed="max" depart="2898.2">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="AB_9_16" type="car" departLane="best" departSpeed="max" depart="2899.0">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AB_9_4" type="car" departLane="best" departSpeed="max" depart="2900.0">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BA_9_15" type="car" departLane="3" departSpeed="max" depart="2901.0">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BC_9_0" type="car" departLane="3" departSpeed="max" depart="2901.4">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <person id="up_48" type="walk" departPos="-0.1" depart="2902.2">
+    <walk edges="south island north" speed="1.3" />
+  </person>
+  <vehicle id="BC_9_7" type="car" departLane="3" departSpeed="max" depart="2914.0">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="BA_9_4" type="car" departLane="3" departSpeed="max" depart="2914.8">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="AC_9_0" type="car" departLane="best" departSpeed="max" depart="2916.0">
+    <route edges="Ain Cout" />
+  </vehicle>
+  <vehicle id="AB_9_0" type="car" departLane="best" departSpeed="max" depart="2917.2">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="CB_9_0" type="car" departLane="best" departSpeed="max" depart="2917.4">
+    <route edges="Cin Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AB_9_18" type="car" departLane="best" departSpeed="max" depart="2918.0">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BA_9_10" type="car" departLane="3" departSpeed="max" depart="2918.6">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="AB_9_23" type="car" departLane="best" departSpeed="max" depart="2925.0">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BC_9_3" type="car" departLane="3" departSpeed="max" depart="2930.4">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="CB_9_2" type="car" departLane="best" departSpeed="max" depart="2931.8">
+    <route edges="Cin Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AB_9_12" type="car" departLane="best" departSpeed="max" depart="2932.2">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BC_9_1" type="car" departLane="3" departSpeed="max" depart="2936.2">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="AB_9_2" type="car" departLane="best" departSpeed="max" depart="2945.2">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BC_9_6" type="car" departLane="3" departSpeed="max" depart="2948.2">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="AC_9_1" type="car" departLane="best" departSpeed="max" depart="2948.4">
+    <route edges="Ain Cout" />
+  </vehicle>
+  <vehicle id="BC_9_11" type="car" departLane="3" departSpeed="max" depart="2949.6">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <person id="down_49" type="walk" departPos="0" depart="2966.2">
+    <walk edges="north island south" speed="1.3" />
+  </person>
+  <vehicle id="AB_9_21" type="car" departLane="best" departSpeed="max" depart="2970.2">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="CB_9_3" type="car" departLane="best" departSpeed="max" depart="2979.2">
+    <route edges="Cin Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BB_9_1" type="car" departLane="4" departSpeed="max" depart="2982.2">
+    <route edges="Bpre Bpost" />
+  </vehicle>
+  <person id="up_49" type="walk" departPos="-0.1" depart="2985.4">
+    <walk edges="south island north" speed="1.3" />
+  </person>
+  <vehicle id="BA_9_3" type="car" departLane="2" departSpeed="max" depart="2996.6">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="AB_9_15" type="car" departLane="best" departSpeed="max" depart="2999.6">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AC_10_2" type="car" departLane="best" departSpeed="max" depart="3002.8">
+    <route edges="Ain Cout" />
+  </vehicle>
+  <vehicle id="AB_10_18" type="car" departLane="best" departSpeed="max" depart="3008.6">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BC_10_6" type="car" departLane="3" departSpeed="max" depart="3010.4">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="AB_10_16" type="car" departLane="best" departSpeed="max" depart="3026.2">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AC_10_3" type="car" departLane="best" departSpeed="max" depart="3029.0">
+    <route edges="Ain Cout" />
+  </vehicle>
+  <vehicle id="BA_10_2" type="car" departLane="2" departSpeed="max" depart="3029.0">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BA_10_10" type="car" departLane="1" departSpeed="max" depart="3029.2">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="CA_10_1" type="car" departLane="best" departSpeed="max" depart="3032.2">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="BB_10_0" type="car" departLane="4" departSpeed="max" depart="3037.2">
+    <route edges="Bpre Bpost" />
+  </vehicle>
+  <person id="up_50" type="walk" departPos="-0.1" depart="3045.4">
+    <walk edges="south island north" speed="1.3" />
+  </person>
+  <person id="down_50" type="walk" departPos="0" depart="3049.2">
+    <walk edges="north island south" speed="1.3" />
+  </person>
+  <vehicle id="AB_10_13" type="car" departLane="best" departSpeed="max" depart="3049.4">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="CB_10_1" type="car" departLane="best" departSpeed="max" depart="3058.6">
+    <route edges="Cin Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BB_10_4" type="car" departLane="4" departSpeed="max" depart="3065.8">
+    <route edges="Bpre Bpost" />
+  </vehicle>
+  <vehicle id="BA_10_11" type="car" departLane="1" departSpeed="max" depart="3067.8">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BC_10_10" type="car" departLane="3" departSpeed="max" depart="3071.6">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="CA_10_0" type="car" departLane="best" departSpeed="max" depart="3071.6">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="AB_10_3" type="car" departLane="best" departSpeed="max" depart="3082.2">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <person id="up_51" type="walk" departPos="-0.1" depart="3084.0">
+    <walk edges="south island north" speed="1.3" />
+  </person>
+  <vehicle id="AC_10_1" type="car" departLane="best" departSpeed="max" depart="3090.2">
+    <route edges="Ain Cout" />
+  </vehicle>
+  <person id="down_51" type="walk" departPos="0" depart="3090.2">
+    <walk edges="north island south" speed="1.3" />
+  </person>
+  <vehicle id="AB_10_15" type="car" departLane="best" departSpeed="max" depart="3092.0">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BC_10_7" type="car" departLane="3" departSpeed="max" depart="3093.6">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="AB_10_21" type="car" departLane="best" departSpeed="max" depart="3094.2">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="CB_10_2" type="car" departLane="best" departSpeed="max" depart="3095.0">
+    <route edges="Cin Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BA_10_3" type="car" departLane="3" departSpeed="max" depart="3095.6">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="CA_10_6" type="car" departLane="best" departSpeed="max" depart="3098.6">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="AB_10_14" type="car" departLane="best" departSpeed="max" depart="3101.4">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="CB_10_5" type="car" departLane="best" departSpeed="max" depart="3104.0">
+    <route edges="Cin Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="CB_10_7" type="car" departLane="best" departSpeed="max" depart="3104.4">
+    <route edges="Cin Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BA_10_9" type="car" departLane="1" departSpeed="max" depart="3108.8">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BC_10_1" type="car" departLane="3" departSpeed="max" depart="3111.4">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="BC_10_12" type="car" departLane="3" departSpeed="max" depart="3113.8">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="AB_10_5" type="car" departLane="best" departSpeed="max" depart="3127.6">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BB_10_2" type="car" departLane="4" departSpeed="max" depart="3136.4">
+    <route edges="Bpre Bpost" />
+  </vehicle>
+  <vehicle id="AB_10_17" type="car" departLane="best" departSpeed="max" depart="3138.4">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BB_10_1" type="car" departLane="4" departSpeed="max" depart="3142.4">
+    <route edges="Bpre Bpost" />
+  </vehicle>
+  <vehicle id="AB_10_9" type="car" departLane="best" departSpeed="max" depart="3152.8">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <person id="down_52" type="walk" departPos="0" depart="3154.6">
+    <walk edges="north island south" speed="1.3" />
+  </person>
+  <vehicle id="CA_10_3" type="car" departLane="best" departSpeed="max" depart="3156.6">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <person id="up_52" type="walk" departPos="-0.1" depart="3157.0">
+    <walk edges="south island north" speed="1.3" />
+  </person>
+  <vehicle id="AB_10_6" type="car" departLane="best" departSpeed="max" depart="3163.4">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BB_10_5" type="car" departLane="4" departSpeed="max" depart="3168.6">
+    <route edges="Bpre Bpost" />
+  </vehicle>
+  <vehicle id="BA_10_6" type="car" departLane="1" departSpeed="max" depart="3174.0">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BC_10_4" type="car" departLane="3" departSpeed="max" depart="3176.8">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="BC_10_2" type="car" departLane="3" departSpeed="max" depart="3179.2">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="AB_10_10" type="car" departLane="best" departSpeed="max" depart="3179.4">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BA_10_14" type="car" departLane="2" departSpeed="max" depart="3179.8">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="AB_10_12" type="car" departLane="best" departSpeed="max" depart="3184.8">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="CB_10_6" type="car" departLane="best" departSpeed="max" depart="3188.2">
+    <route edges="Cin Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="CB_10_3" type="car" departLane="best" departSpeed="max" depart="3188.8">
+    <route edges="Cin Bexit Bout Bpost" />
+  </vehicle>
+  <person id="up_53" type="walk" departPos="-0.1" depart="3190.0">
+    <walk edges="south island north" speed="1.3" />
+  </person>
+  <person id="down_53" type="walk" departPos="0" depart="3191.6">
+    <walk edges="north island south" speed="1.3" />
+  </person>
+  <vehicle id="BA_10_15" type="car" departLane="1" departSpeed="max" depart="3191.8">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="CA_10_7" type="car" departLane="best" departSpeed="max" depart="3203.8">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="AB_10_11" type="car" departLane="best" departSpeed="max" depart="3211.8">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BC_10_11" type="car" departLane="3" departSpeed="max" depart="3212.4">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="AB_10_0" type="car" departLane="best" departSpeed="max" depart="3220.8">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BA_10_7" type="car" departLane="1" departSpeed="max" depart="3223.0">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="AB_10_20" type="car" departLane="best" departSpeed="max" depart="3226.8">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BA_10_13" type="car" departLane="3" departSpeed="max" depart="3233.0">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BC_10_9" type="car" departLane="3" departSpeed="max" depart="3236.0">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="CB_10_0" type="car" departLane="best" departSpeed="max" depart="3238.8">
+    <route edges="Cin Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BC_10_13" type="car" departLane="3" departSpeed="max" depart="3239.6">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="AB_10_19" type="car" departLane="best" departSpeed="max" depart="3240.8">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AC_10_0" type="car" departLane="best" departSpeed="max" depart="3241.0">
+    <route edges="Ain Cout" />
+  </vehicle>
+  <vehicle id="BA_10_12" type="car" departLane="2" departSpeed="max" depart="3243.6">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BC_10_3" type="car" departLane="3" departSpeed="max" depart="3244.8">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="BC_10_5" type="car" departLane="3" departSpeed="max" depart="3247.2">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="CA_10_2" type="car" departLane="best" departSpeed="max" depart="3249.6">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="CA_10_4" type="car" departLane="best" departSpeed="max" depart="3253.8">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="BA_10_4" type="car" departLane="2" departSpeed="max" depart="3256.0">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="AA_10_1" type="car" departLane="best" departSpeed="max" depart="3258.4">
+    <route edges="Ain Aout" />
+  </vehicle>
+  <vehicle id="BC_10_14" type="car" departLane="3" departSpeed="max" depart="3260.0">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="CB_10_4" type="car" departLane="best" departSpeed="max" depart="3261.2">
+    <route edges="Cin Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BA_10_8" type="car" departLane="1" departSpeed="max" depart="3265.2">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="AB_10_8" type="car" departLane="best" departSpeed="max" depart="3266.0">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BA_10_5" type="car" departLane="3" departSpeed="max" depart="3270.8">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BB_10_3" type="car" departLane="4" departSpeed="max" depart="3274.4">
+    <route edges="Bpre Bpost" />
+  </vehicle>
+  <vehicle id="AB_10_7" type="car" departLane="best" departSpeed="max" depart="3275.0">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BC_10_8" type="car" departLane="3" departSpeed="max" depart="3275.2">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <person id="up_54" type="walk" departPos="-0.1" depart="3277.6">
+    <walk edges="south island north" speed="1.3" />
+  </person>
+  <vehicle id="CA_10_5" type="car" departLane="best" departSpeed="max" depart="3279.8">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="AB_10_2" type="car" departLane="best" departSpeed="max" depart="3282.4">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BC_10_0" type="car" departLane="3" departSpeed="max" depart="3286.6">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="BA_10_1" type="car" departLane="2" departSpeed="max" depart="3287.8">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <person id="down_54" type="walk" departPos="0" depart="3287.8">
+    <walk edges="north island south" speed="1.3" />
+  </person>
+  <vehicle id="BA_10_0" type="car" departLane="2" departSpeed="max" depart="3289.4">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="AA_10_0" type="car" departLane="best" departSpeed="max" depart="3289.8">
+    <route edges="Ain Aout" />
+  </vehicle>
+  <vehicle id="AB_10_4" type="car" departLane="best" departSpeed="max" depart="3292.0">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AB_10_1" type="car" departLane="best" departSpeed="max" depart="3298.8">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BA_11_7" type="car" departLane="3" departSpeed="max" depart="3300.4">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="CA_11_1" type="car" departLane="best" departSpeed="max" depart="3303.8">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <person id="down_55" type="walk" departPos="0" depart="3307.6">
+    <walk edges="north island south" speed="1.3" />
+  </person>
+  <vehicle id="AB_11_3" type="car" departLane="best" departSpeed="max" depart="3312.8">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BC_11_2" type="car" departLane="3" departSpeed="max" depart="3321.0">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="AB_11_0" type="car" departLane="best" departSpeed="max" depart="3324.0">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AB_11_2" type="car" departLane="best" departSpeed="max" depart="3327.6">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AB_11_5" type="car" departLane="best" departSpeed="max" depart="3329.0">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="CA_11_7" type="car" departLane="best" departSpeed="max" depart="3330.2">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="BB_11_2" type="car" departLane="4" departSpeed="max" depart="3338.0">
+    <route edges="Bpre Bpost" />
+  </vehicle>
+  <vehicle id="AB_11_22" type="car" departLane="best" departSpeed="max" depart="3338.6">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AB_11_23" type="car" departLane="best" departSpeed="max" depart="3339.6">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BB_11_3" type="car" departLane="4" departSpeed="max" depart="3346.4">
+    <route edges="Bpre Bpost" />
+  </vehicle>
+  <vehicle id="BB_11_4" type="car" departLane="4" departSpeed="max" depart="3348.0">
+    <route edges="Bpre Bpost" />
+  </vehicle>
+  <vehicle id="BC_11_6" type="car" departLane="3" departSpeed="max" depart="3349.6">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="AB_11_13" type="car" departLane="best" departSpeed="max" depart="3354.0">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <person id="up_55" type="walk" departPos="-0.1" depart="3355.6">
+    <walk edges="south island north" speed="1.3" />
+  </person>
+  <vehicle id="CA_11_6" type="car" departLane="best" departSpeed="max" depart="3364.6">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <person id="down_56" type="walk" departPos="0" depart="3374.4">
+    <walk edges="north island south" speed="1.3" />
+  </person>
+  <vehicle id="BA_11_10" type="car" departLane="1" departSpeed="max" depart="3376.8">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="AB_11_21" type="car" departLane="best" departSpeed="max" depart="3377.8">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AB_11_11" type="car" departLane="best" departSpeed="max" depart="3387.6">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AB_11_1" type="car" departLane="best" departSpeed="max" depart="3393.6">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <person id="up_56" type="walk" departPos="-0.1" depart="3396.6">
+    <walk edges="south island north" speed="1.3" />
+  </person>
+  <vehicle id="AB_11_7" type="car" departLane="best" departSpeed="max" depart="3397.4">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AB_11_18" type="car" departLane="best" departSpeed="max" depart="3399.4">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BC_11_3" type="car" departLane="3" departSpeed="max" depart="3409.2">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="AB_11_8" type="car" departLane="best" departSpeed="max" depart="3414.0">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BC_11_4" type="car" departLane="3" departSpeed="max" depart="3417.8">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="CA_11_3" type="car" departLane="best" departSpeed="max" depart="3417.8">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="CB_11_0" type="car" departLane="best" departSpeed="max" depart="3422.4">
+    <route edges="Cin Bexit Bout Bpost" />
+  </vehicle>
+  <person id="up_57" type="walk" departPos="-0.1" depart="3426.2">
+    <walk edges="south island north" speed="1.3" />
+  </person>
+  <vehicle id="BB_11_0" type="car" departLane="4" departSpeed="max" depart="3427.2">
+    <route edges="Bpre Bpost" />
+  </vehicle>
+  <vehicle id="BA_11_4" type="car" departLane="1" departSpeed="max" depart="3428.8">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BA_11_5" type="car" departLane="2" departSpeed="max" depart="3432.4">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="AB_11_4" type="car" departLane="best" departSpeed="max" depart="3435.2">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="CA_11_9" type="car" departLane="best" departSpeed="max" depart="3441.4">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <person id="down_57" type="walk" departPos="0" depart="3443.0">
+    <walk edges="north island south" speed="1.3" />
+  </person>
+  <vehicle id="AC_11_1" type="car" departLane="best" departSpeed="max" depart="3445.0">
+    <route edges="Ain Cout" />
+  </vehicle>
+  <vehicle id="BA_11_6" type="car" departLane="1" departSpeed="max" depart="3465.4">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="AB_11_20" type="car" departLane="best" departSpeed="max" depart="3466.6">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AC_11_3" type="car" departLane="best" departSpeed="max" depart="3468.2">
+    <route edges="Ain Cout" />
+  </vehicle>
+  <vehicle id="BA_11_9" type="car" departLane="2" departSpeed="max" depart="3469.2">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="AC_11_2" type="car" departLane="best" departSpeed="max" depart="3473.4">
+    <route edges="Ain Cout" />
+  </vehicle>
+  <vehicle id="CB_11_2" type="car" departLane="best" departSpeed="max" depart="3473.6">
+    <route edges="Cin Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AC_11_0" type="car" departLane="best" departSpeed="max" depart="3476.4">
+    <route edges="Ain Cout" />
+  </vehicle>
+  <vehicle id="CA_11_8" type="car" departLane="best" departSpeed="max" depart="3480.8">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="BA_11_3" type="car" departLane="1" departSpeed="max" depart="3486.2">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="CA_11_2" type="car" departLane="best" departSpeed="max" depart="3490.4">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="AA_11_0" type="car" departLane="best" departSpeed="max" depart="3491.2">
+    <route edges="Ain Aout" />
+  </vehicle>
+  <vehicle id="AB_11_17" type="car" departLane="best" departSpeed="max" depart="3493.6">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AB_11_19" type="car" departLane="best" departSpeed="max" depart="3493.6">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AB_11_10" type="car" departLane="best" departSpeed="max" depart="3498.8">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BA_11_0" type="car" departLane="3" departSpeed="max" depart="3502.8">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BB_11_5" type="car" departLane="4" departSpeed="max" depart="3504.0">
+    <route edges="Bpre Bpost" />
+  </vehicle>
+  <vehicle id="AB_11_6" type="car" departLane="best" departSpeed="max" depart="3510.4">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <person id="down_58" type="walk" departPos="0" depart="3520.6">
+    <walk edges="north island south" speed="1.3" />
+  </person>
+  <person id="up_58" type="walk" departPos="-0.1" depart="3520.6">
+    <walk edges="south island north" speed="1.3" />
+  </person>
+  <vehicle id="AB_11_12" type="car" departLane="best" departSpeed="max" depart="3520.8">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BA_11_8" type="car" departLane="3" departSpeed="max" depart="3522.2">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="CA_11_5" type="car" departLane="best" departSpeed="max" depart="3523.8">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="BA_11_2" type="car" departLane="2" departSpeed="max" depart="3525.2">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="BB_11_1" type="car" departLane="4" departSpeed="max" depart="3526.2">
+    <route edges="Bpre Bpost" />
+  </vehicle>
+  <vehicle id="AB_11_15" type="car" departLane="best" departSpeed="max" depart="3533.8">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="AB_11_16" type="car" departLane="best" departSpeed="max" depart="3536.0">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="CA_11_10" type="car" departLane="best" departSpeed="max" depart="3540.6">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="BC_11_0" type="car" departLane="3" departSpeed="max" depart="3555.0">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="BC_11_1" type="car" departLane="3" departSpeed="max" depart="3556.0">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="BC_11_7" type="car" departLane="3" departSpeed="max" depart="3558.0">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="CB_11_1" type="car" departLane="best" departSpeed="max" depart="3561.6">
+    <route edges="Cin Bexit Bout Bpost" />
+  </vehicle>
+  <person id="up_59" type="walk" departPos="-0.1" depart="3568.2">
+    <walk edges="south island north" speed="1.3" />
+  </person>
+  <vehicle id="AB_11_24" type="car" departLane="best" departSpeed="max" depart="3569.8">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="BA_11_1" type="car" departLane="2" departSpeed="max" depart="3571.2">
+    <route edges="Bpre Bin Bstop Aout" />
+  </vehicle>
+  <vehicle id="CA_11_0" type="car" departLane="best" departSpeed="max" depart="3573.0">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="AB_11_9" type="car" departLane="best" departSpeed="max" depart="3574.0">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <vehicle id="CA_11_4" type="car" departLane="best" departSpeed="max" depart="3577.4">
+    <route edges="Cin Aout" />
+  </vehicle>
+  <vehicle id="CC_11_0" type="car" departLane="best" departSpeed="max" depart="3582.6">
+    <route edges="Cin Cout" />
+  </vehicle>
+  <vehicle id="BC_11_5" type="car" departLane="3" departSpeed="max" depart="3586.0">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="BC_11_8" type="car" departLane="3" departSpeed="max" depart="3590.6">
+    <route edges="Bpre Bin Bstop Cout" />
+  </vehicle>
+  <vehicle id="AB_11_14" type="car" departLane="best" departSpeed="max" depart="3596.2">
+    <route edges="Ain Bexit Bout Bpost" />
+  </vehicle>
+  <person id="down_59" type="walk" departPos="0" depart="3597.0">
+    <walk edges="north island south" speed="1.3" />
+  </person>
+</routes>

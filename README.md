@@ -1,0 +1,37 @@
+# 公常路 × 尖岭路 · J2 安全岛双向过街仿真
+
+SUMO 现状基线，用于比较后续行人信号配时方案。模型采用周五 17:00–18:00 机动车分时统计，行人为合成探测样本，结果尚未校准。
+
+## 直接看仿真
+
+1. 在 GitHub 点击 **Code → Download ZIP**，解压整个文件夹。
+2. 打开 SUMO-GUI，选择 **File → Open Simulation**，打开 [upload/T.sumocfg](upload/T.sumocfg)。请让同目录的两个 XML 文件保持原名。
+3. Delay 设为 40–100 ms，按播放键，放大右侧横道。B 口掉头开口位于斑马线上游。使用校内平台时，只上传 upload 中三个文件到同一目录。
+
+已验证 SUMO 1.29.0。校内 1.20.0 尚未验证。观看动画无需 Python。
+
+## 复跑与建模
+
+使用 Python 3.10+ 标准库，将 sumo 和 netconvert 加入 PATH。在仓库根目录运行以下命令，Windows 可将 python3 换成 py。
+
+```sh
+python3 run.py
+```
+
+run.py 运行当前配置并调用 verify.py。输出 work/pedestrians.csv、车辆行程、碰撞记录及逐帧轨迹。再次运行会覆盖 work 内结果。基线检查包括 821 辆车、120 名行人、48 辆提前掉头车的轨迹以及灯色时序。
+
+如需从 [分时需求](demand.csv) 重建，执行以下命令。这会覆盖 upload 中三个文件。无需原始调查表。
+
+```sh
+python3 build.py
+python3 run.py
+```
+
+建网时 Bexit_3 无直接上游连接的提示是已知限制。详见[现状说明](现状说明.md)。
+
+## 协作约定
+
+- 标签 v1.0.0 固定现状。新方案从 main 新建分支，例如 git switch -c optimize/j2-offset。
+- 调整 build.py 时同步提交生成文件。改变时序时同步更新对应断言，保留车辆数、路径和碰撞检查。
+- 用同一需求和随机种子对照，汇报双向连续率、岛上停步、起点等待及车辆延误。记录假设和 SUMO 版本。
+- 有写权限的成员推送分支并发起 Pull Request。其他成员可先 Fork 再提交。请勿提交原始录像、个人信息或本地运行环境。
