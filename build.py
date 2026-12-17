@@ -1,4 +1,5 @@
 from pathlib import Path
+import json
 import os,subprocess as sp,xml.etree.ElementTree as E,random,csv,statistics as st,collections as co
 os.chdir(Path(__file__).parent)
 Path("work").mkdir(exist_ok=True)
@@ -40,8 +41,10 @@ for tl in net.findall('tlLogic'):
 for lane in net.iter('lane'):lane.attrib.pop('outlineShape',None)
 save(net,'upload/T.net.xml')
 rng=random.Random(42)
+pedestrian_parameters=json.loads(Path("pedestrian_model/parameters.json").read_text())
+assert pedestrian_parameters["generation_duration_s"] == pedestrian_parameters["persons_per_direction"] * pedestrian_parameters["arrival_bin_s"]
 r=E.Element('routes')
-add(r,'vType',id='walk',vClass='pedestrian',maxSpeed=1.3,speedFactor=1,speedDev=0)
+add(r,'vType',id='walk',vClass='pedestrian',maxSpeed=pedestrian_parameters['speed_m_s'],speedFactor=1,speedDev=0)
 add(r,'vType',id='car',vClass='passenger',length=5,minGap=2.5)
 events=[]
 with open('demand.csv', encoding='utf-8-sig') as f:
@@ -64,11 +67,11 @@ with open('demand.csv', encoding='utf-8-sig') as f:
      add(el,'route',edges='Bpre Bpost' if a==dest=='B' else ('Bpre Bin Bstop' if a=='B' else a+'in')+' '+('Bexit Bout Bpost' if dest=='B' else dest+'out'))
      events.append((i*300+rng.randrange(1500)/5,el))
   print(a,total)
-for d,edges in [('down','north island south'),('up','south island north')]:
- for i in range(60):
+for d,edges in pedestrian_parameters['directions'].items():
+ for i in range(pedestrian_parameters["persons_per_direction"]):
   el=E.Element('person',id=f'{d}_{i}',type='walk',departPos='0' if d=='down' else '-0.1')
-  add(el,'walk',edges=edges,speed=1.3)
-  events.append((i*60+rng.randrange(300)/5,el))
+  add(el,'walk',edges=edges,speed=pedestrian_parameters['speed_m_s'])
+  events.append((i*pedestrian_parameters["arrival_bin_s"]+rng.randrange(pedestrian_parameters["arrival_bin_s"]*5)/5,el))
 for t,el in sorted(events,key=lambda v:v[0]):
  el.set('depart',str(t));r.append(el)
 save(r,'upload/T.rou.xml')

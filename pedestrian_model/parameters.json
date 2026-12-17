@@ -1,0 +1,12 @@
+{
+  "speed_m_s": 1.3,
+  "persons_per_direction": 60,
+  "generation_duration_s": 3600,
+  "arrival_bin_s": 60,
+  "status": "default_demand_with_observed_dwell_reference",
+  "directions": {
+    "down": "north island south",
+    "up": "south island north"
+  },
+  "note": "流量、方向比例、速度和到达规律均沿用假设。实测岛上停留时间只作核验参考，未用于拟合。"
+}
