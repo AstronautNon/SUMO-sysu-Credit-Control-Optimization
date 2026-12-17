@@ -4,7 +4,9 @@ SUMO 现状基线，用于比较后续行人信号配时方案。模型采用周
 
 ## 信控优化研究
 
-[20 秒放行位置评价](allred/evaluation.md) · [A→C 放行时长比较（15、20、25 秒）](duration/README.md) · [123 秒周期对照](allred_over100s/evaluation.md) · [五维评价汇总](five_dimensions.md) · [机动车相位解耦（设计稿）](phase_decoupling/README.md)
+[20 秒放行位置评价](allred/evaluation.md) · [A→C 放行时长比较（15、20、25 秒）](duration/README.md) · [123 秒周期对照](allred_over100s/evaluation.md) · [五维评价汇总](five_dimensions.md) · [机动车相位解耦与 R3 正式评价](phase_decoupling/README.md)
+
+**R3 三相位重排**已完成十轮配对仿真。双向连续率从 12.00% 提高至 49.42%，车均时间损失基本持平。下载完整仓库后用 SUMO-GUI 打开 [R3.sumocfg](phase_decoupling/R3.sumocfg)。
 
 1. **延长全红，集中放行 20 秒**（100 s 周期，压缩机动车绿灯）。已比较三个插入位置，当前只验证 J2。机动车全红 3 秒，前后均绿的行人灯保持绿灯。优先 A→C，B→A 为对照，C→B 检出 4 次模拟人车碰撞。
 2. **新增两个协调放行窗口**。拟比较 10+10、8+12、12+8 秒，并单独控制过渡时间成本。尚未仿真。
