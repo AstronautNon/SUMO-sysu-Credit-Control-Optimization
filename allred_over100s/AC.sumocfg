@@ -1,0 +1,16 @@
+<configuration>
+  <input>
+    <net-file value="AC.net.xml" />
+    <route-files value="../upload/T.rou.xml" />
+  </input>
+  <time>
+    <step-length value="0.2" />
+    <end value="4200" />
+  </time>
+  <processing>
+    <time-to-teleport value="-1" />
+  </processing>
+  <random_number>
+    <seed value="42" />
+  </random_number>
+</configuration>
