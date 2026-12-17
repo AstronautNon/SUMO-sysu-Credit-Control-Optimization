@@ -179,11 +179,11 @@
     <phase duration="3" state="r" />
   </tlLogic>
   <tlLogic id="T" type="static" programID="0" offset="0">
-    <phase duration="20" state="rGGGGrrr" />
-    <phase duration="3" state="ryyyyrrr" />
+    <phase duration="20" state="rGGGrrrr" />
+    <phase duration="3" state="ryyyrrrr" />
     <phase duration="3" state="rrrrrrrr" />
-    <phase duration="32" state="rrrrrrrG" />
-    <phase duration="3" state="rrrrrrry" />
+    <phase duration="32" state="rrrrGrrG" />
+    <phase duration="3" state="rrrryrry" />
     <phase duration="3" state="rrrrrrrr" />
     <phase duration="30" state="GrrrrGGr" />
     <phase duration="3" state="yrrrryyr" />

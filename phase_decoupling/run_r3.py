@@ -10,7 +10,15 @@ import allred as sim
 
 def build():
     net = ET.parse('upload/T.net.xml')
-    movements = [{'CA', 'CC', 'AC'}, {'AA'}, {'AB', 'CB'}]
+    movements = [{'CA', 'CC'}, {'AA','AC'}, {'AB', 'CB'}]
+    # B is gated by U in P2. Check both halves, including U-turn exits.
+    flows = [movements[0], movements[1] | {'BA','BC'}, movements[2]]
+    for arm in 'ABC':
+        for side in (0,1):
+            assert any(all(m[side] != arm for m in group) for group in flows)
+    foes = net.findall("junction[@id='T']/request")
+    for active in ((6,7,8),(0,1,2,3,4,9,12),(5,10,11)):
+        assert all(foes[i].get('foes')[-1-j]=='0' for i in active for j in active)
     links = sorted(net.findall("connection[@tl='T']"), key=lambda c: int(c.get('linkIndex')))
     labels = [c.get('from')[0] + c.get('to')[0] for c in links]
     assert labels == ['CB', 'CA', 'CA', 'CC', 'AC', 'AB', 'AB', 'AA']

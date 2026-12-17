@@ -29,7 +29,7 @@ C/B/A 机动车绿灯都取 20 s，仍各接 3 s 黄灯 + 3 s 全红，周期 78
 
 ### 机动车相位解耦（设计稿）
 
-按 `upload/T.net.xml` 的 junction request foes 校核了 M1/M2/M3 的相位逻辑，并补充一个保持 100 s、不增阶段的三相位重排 R3。见 [相位逻辑图与冲突校核](phase_decoupling/README.md)。这是设计稿，尚未建正式实验目录。
+按 `upload/T.net.xml` 的 junction request foes 校核了 M1/M2/M3 的相位逻辑，并补充一个保持 100 s、不增阶段的三相位重排 R3。见 [相位逻辑图与冲突校核](phase_decoupling/README.md)。修订版 R3 将 A 右转移至 P2。A、C 横道仅核查分段放行窗口，尚未模拟其行人。
 
 ## 直接看仿真
 
