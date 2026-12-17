@@ -52,6 +52,7 @@ def build(name):
     cfg=ET.parse('upload/T.sumocfg')
     cfg.find('input/net-file').set('value',name+'.net.xml')
     cfg.find('input/route-files').set('value','../upload/T.rou.xml')
+    cfg.find('input/gui-settings-file').set('value','../upload/T.settings.xml')
     save(cfg,out/(name+'.sumocfg'))
 
 def demand(seed):

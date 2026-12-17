@@ -20,6 +20,7 @@ for name,times in plans.items():
     sim.save(net,sim.out/(name+'.net.xml'))
     cfg=ET.parse('allred/AC.sumocfg')
     cfg.find('input/net-file').set('value',name+'.net.xml')
+    cfg.find('input/gui-settings-file').set('value','../upload/T.settings.xml')
     sim.save(cfg,sim.out/(name+'.sumocfg'))
 rows=[]
 for seed in range(42,52):
