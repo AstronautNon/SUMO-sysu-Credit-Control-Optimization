@@ -16,6 +16,10 @@ OUT.mkdir(exist_ok=True)
 WORK.mkdir(parents=True, exist_ok=True)
 
 DURATIONS = [20, 3, 3, 20, 3, 3, 20, 3, 3]
+EVENT_FIELDS = (
+    "case collider colliderBack colliderFront colliderSpeed colliderType "
+    "lane pos seed time type victim victimBack victimFront victimSpeed victimType"
+).split()
 
 
 def save(tree, path):
@@ -60,7 +64,8 @@ if __name__ == "__main__":
         print(seed, flush=True)
 
     with open(OUT / "events.csv", "w", newline="") as f:
-        writer = csv.DictWriter(f, fieldnames=sorted({k for e in sim.events for k in e}), lineterminator="\n")
+        fields = sorted({k for e in sim.events for k in e}) or EVENT_FIELDS
+        writer = csv.DictWriter(f, fieldnames=fields, lineterminator="\n")
         writer.writeheader()
         writer.writerows(sim.events)
 
