@@ -1,0 +1,17 @@
+<configuration>
+  <input>
+    <net-file value="C20.net.xml" />
+    <route-files value="../upload/T.rou.xml" />
+    <gui-settings-file value="../upload/T.settings.xml" />
+  </input>
+  <time>
+    <step-length value="0.2" />
+    <end value="4200" />
+  </time>
+  <processing>
+    <time-to-teleport value="-1" />
+  </processing>
+  <random_number>
+    <seed value="42" />
+  </random_number>
+</configuration>
