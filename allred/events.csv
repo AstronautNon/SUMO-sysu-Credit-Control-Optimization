@@ -1,0 +1,4 @@
+case,collider,colliderBack,colliderFront,colliderSpeed,colliderType,lane,pos,seed,time,type,victim,victimBack,victimFront,victimSpeed,victimType
+CB,BA_6_19,"220.84,194.30","215.84,194.30",3.98,car,:U_0_1,11.92,42,1845.40,crossing,up_29,"217.66,193.97","217.66,193.97",1.29,walk
+CB,BA_9_20,"216.78,194.30","211.78,194.30",5.74,car,:U_0_1,12.89,47,2946.20,crossing,up_48,"217.02,194.94","217.02,194.94",1.15,walk
+CB,BA_0_0,"216.98,194.30","211.98,194.30",5.46,car,:U_0_1,13.04,50,146.60,crossing,up_1,"217.02,195.09","217.02,195.09",1.26,walk

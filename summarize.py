@@ -21,5 +21,11 @@ for key,g in groups.items():
 lines+=['','|方案|A 车均时间损失|B 车均时间损失|C 车均时间损失|岛上峰值人数均值|','|---|---|---|---|---|']
 for key,g in groups.items():
     lines.append('|'+key+'|'+ '|'.join('%.2f'%mean(x[k] for x in g) for k in ['A_timeLoss','B_timeLoss','C_timeLoss','island_peak'])+'|')
+lines+=['','|方案|双向连续率|岛上平均停步 s|停车车辆占比|A 峰值辆|B 峰值辆|C 峰值辆|累计碰撞记录|','|---|---|---|---|---|---|---|---|']
+for key,g in groups.items():
+    def avg(k):return mean(r[k] for r in g)
+    def pair(k):return (avg('up_'+k)+avg('down_'+k))/2
+    lines.append(f"|{key}|{pair('zero_pct'):.2f}%|{pair('stop'):.2f}|{avg('stop_pct'):.2f}%|{avg('A_peak_stopped'):.1f}|{avg('B_peak_stopped'):.1f}|{avg('C_peak_stopped'):.1f}|{sum(int(r['collisions']) for r in g)}|")
+lines+=['','峰值为每轮各进口同时停步车辆数最大值，再跨轮取均值。B 含掉头开口上游。双向均值按人数等权。']
 print(*lines,sep='\n')
 (root/'summary.md').write_text('\n'.join(lines)+'\n',encoding='utf8')
