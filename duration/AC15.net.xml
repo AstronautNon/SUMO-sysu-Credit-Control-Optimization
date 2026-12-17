@@ -204,7 +204,7 @@
     <phase duration="3" state="rrrrrG" />
     <phase duration="3" state="rrrrrG" />
     <phase duration="15" state="rrrrrG" />
-    <phase duration="3" state="rrrrrr" />
+    <phase duration="3" state="rrrrrG" />
   </tlLogic>
   <junction id="A" type="priority" x="0.00" y="180.00" incLanes="Aout_0 Aout_1 Aout_2 Aout_3" intLanes=":A_0_0" shape="0.00,177.95 0.00,196.05 0.00,182.05">
     <request index="0" response="0" foes="0" cont="0" />

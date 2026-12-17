@@ -16,7 +16,7 @@ for name,times in plans.items():
         for i,t in zip((0,3,6,9),times):
             tl[i].set('duration',str(t))
         assert sum(int(p.get('duration')) for p in tl)==100
-        assert tl[-1].get('duration')=='3' and set(tl[-1].get('state'))=={'r'}
+        sim.check_gap(tl,len(tl)-1)
     sim.save(net,sim.out/(name+'.net.xml'))
     cfg=ET.parse('allred/AC.sumocfg')
     cfg.find('input/net-file').set('value',name+'.net.xml')

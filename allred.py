@@ -13,6 +13,15 @@ def save(tree,path):
     ET.indent(tree)
     tree.write(path,encoding='utf-8')
 
+def check_gap(tl,i):
+    # Keep green only on pedestrian links green on both sides of a clearance.
+    prev=tl[i-1].get('state')
+    nxt=tl[(i+1)%len(tl)].get('state')
+    expected='r'*len(prev)
+    if tl.get('id') in ('U','D') and prev[-1]==nxt[-1]=='G':
+        expected=expected[:-1]+'G'
+    assert tl[i].get('duration')=='3' and tl[i].get('state')==expected
+
 def build(name):
     net=ET.parse('upload/T.net.xml')
     if name!='S0':
@@ -25,7 +34,7 @@ def build(name):
             phases.extend([(g,3*i,u,d),(3,3*i+1,u,d)])
             if common:
                 phases.extend([(3,2,u,d),(20,2,True,True)])
-            phases.append((3,2,a=='A' and not common,False))
+            phases.append((3,2,a=='A' or (common and a=='B'),common and a=='C'))
         assert sum(p[0] for p in phases)==100
         assert sum(p[0] for p in phases if p[2] and p[3])==20
         for tl in net.findall('tlLogic'):
@@ -38,7 +47,7 @@ def build(name):
                 ET.SubElement(tl,'phase',duration=str(dur),state=s)
         for tl in net.findall('tlLogic'):
             i=next(i for i,x in enumerate(tl) if x.get('duration')=='20')
-            assert tl[i+1].get('duration')=='3' and set(tl[i+1].get('state'))=={'r'}
+            check_gap(tl,i+1)
     save(net,out/(name+'.net.xml'))
     cfg=ET.parse('upload/T.sumocfg')
     cfg.find('input/net-file').set('value',name+'.net.xml')
