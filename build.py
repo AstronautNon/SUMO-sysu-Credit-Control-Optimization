@@ -41,7 +41,7 @@ for tl in net.findall('tlLogic'):
 for lane in net.iter('lane'):lane.attrib.pop('outlineShape',None)
 save(net,'upload/T.net.xml')
 rng=random.Random(42)
-pedestrian_parameters=json.loads(Path("pedestrian_model/parameters.json").read_text())
+pedestrian_parameters=json.loads(Path("pedestrian_model/parameters.json").read_text(encoding="utf-8"))
 assert pedestrian_parameters["generation_duration_s"] == pedestrian_parameters["persons_per_direction"] * pedestrian_parameters["arrival_bin_s"]
 r=E.Element('routes')
 add(r,'vType',id='walk',vClass='pedestrian',maxSpeed=pedestrian_parameters['speed_m_s'],speedFactor=1,speedDev=0)

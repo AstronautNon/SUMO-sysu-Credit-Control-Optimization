@@ -11,7 +11,7 @@ def read(name):
     with (root/name).open(encoding='utf-8-sig') as f:
         return list(csv.DictReader(f))
 
-cfg = json.loads((root/'pedestrian_model/parameters.json').read_text())
+cfg = json.loads((root/'pedestrian_model/parameters.json').read_text(encoding='utf-8'))
 people = ET.parse(root/'upload/T.rou.xml').findall('person')
 assert len(people) == 120 and cfg['persons_per_direction'] == 60
 for d, edges in cfg['directions'].items():
