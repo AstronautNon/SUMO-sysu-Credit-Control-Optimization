@@ -56,7 +56,7 @@ def demand(seed):
     save(r,w/'flow.xml')
 
 def run(name,seed):
-    w=Path('work/allred')/name
+    w=out.parent/'work'/out.name/name
     w.mkdir(exist_ok=True)
     subprocess.run(['sumo','-c',str(out/(name+'.sumocfg')),'-r',str(w.parent/'flow.xml'),
         '--seed',str(seed),'--no-step-log','--collision.check-junctions',
@@ -110,22 +110,23 @@ def run(name,seed):
         record[d+'_40_pct']=100*mean(x[1]>=200 for x in g)
     return record
 
-cases=['S0','CB','BA','AC']
-for c in cases: build(c)
-rows=[]
 events=[]
-for seed in range(42,42+int(sys.argv[1] if len(sys.argv)>1 else 10)):
-    demand(seed)
-    with ThreadPoolExecutor(4) as pool:
-        rows.extend(pool.map(lambda c:run(c,seed),cases))
-    print(seed,flush=True)
-with open(out/'events.csv','w',newline='') as f:
-    writer=csv.DictWriter(f,fieldnames=sorted({k for e in events for k in e}),lineterminator='\n')
-    writer.writeheader()
-    writer.writerows(events)
-with open(out/'results.csv','w',newline='') as f:
-    writer=csv.DictWriter(f,fieldnames=list(rows[0]),lineterminator='\n')
-    writer.writeheader()
-    writer.writerows(rows)
-for c in cases:
-    print(c,{k:round(mean(x[k] for x in rows if x['case']==c),2) for k in rows[0] if k!='case'})
+if __name__=='__main__':
+    cases=['S0','CB','BA','AC']
+    for c in cases: build(c)
+    rows=[]
+    for seed in range(42,42+int(sys.argv[1] if len(sys.argv)>1 else 10)):
+        demand(seed)
+        with ThreadPoolExecutor(4) as pool:
+            rows.extend(pool.map(lambda c:run(c,seed),cases))
+        print(seed,flush=True)
+    with open(out/'events.csv','w',newline='') as f:
+        writer=csv.DictWriter(f,fieldnames=sorted({k for e in events for k in e}),lineterminator='\n')
+        writer.writeheader()
+        writer.writerows(events)
+    with open(out/'results.csv','w',newline='') as f:
+        writer=csv.DictWriter(f,fieldnames=list(rows[0]),lineterminator='\n')
+        writer.writeheader()
+        writer.writerows(rows)
+    for c in cases:
+        print(c,{k:round(mean(x[k] for x in rows if x['case']==c),2) for k in rows[0] if k!='case'})
