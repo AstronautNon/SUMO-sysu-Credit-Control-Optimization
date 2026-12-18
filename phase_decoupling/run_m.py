@@ -36,7 +36,8 @@ def build(name, plan):
             assert not ('CA' in group and group & {'AA','AB'})
             for duration,color in [(seconds,'G'),(3,'y'),(3,'r')]:
                 if node == 'T':
-                    state = ''.join(color if m in group else 'r' for m in labels)
+                    state = ''.join('G' if m in group & following else
+                                    color if m in group else 'r' for m in labels)
                 else:
                     assert node in ('U','D')
                     conflict = B if node == 'U' else {'AB','CB'}
@@ -45,7 +46,13 @@ def build(name, plan):
                     state = vehicles + ('r' if blocked else 'G')
                 ET.SubElement(tl,'phase',duration=str(duration),state=state)
         for i in range(2,len(tl),3):
-            sim.check_gap(tl,i)
+            if node != 'T':
+                sim.check_gap(tl,i)
+                continue
+            before, after = tl[i-2].get('state'), tl[(i+1)%len(tl)].get('state')
+            for k,(a,b) in enumerate(zip(before,after)):
+                expected = 'GG' if a == b == 'G' else 'yr' if a == 'G' else 'rr'
+                assert tl[i-1].get('state')[k] + tl[i].get('state')[k] == expected
     sim.save(net,sim.out/(name+'.net.xml'))
     cfg = ET.parse('phase_decoupling/R3.sumocfg')
     cfg.find('input/net-file').set('value',name+'.net.xml')
